@@ -6,7 +6,7 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-11-28",
   "count": 708,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
@@ -2036,7 +2036,7 @@
       "category": "image-relief",
       "secondaryCategories": [],
       "pricing": "paid",
-      "priceNote": "One-time license: Personal $35, Digital $70, Commercial $199 (Black Friday sale through Dec 1, 2026: $30 and $60). No free trial; all sales final.",
+      "priceNote": "One-time license: Personal $35, Digital $70, Commercial $150 (sale through Dec 1, 2026: $30, $60 and $140). No free trial; all sales final.",
       "platform": [
         "windows",
         "mac"
@@ -2047,7 +2047,7 @@
       "multicolor": true,
       "accountRequired": true,
       "openSource": false,
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-11-28",
       "ownedBySite": false
     },
     {
