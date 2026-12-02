@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-11-29",
-  "count": 710,
+  "dateModified": "2026-12-01",
+  "count": 716,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -11440,18 +11440,19 @@
       "secondaryCategories": [
         "boxes"
       ],
-      "pricing": "free",
-      "priceNote": "Free to generate and download; an optional paid service prints and ships finished parts (US only)",
+      "pricing": "freemium",
+      "priceNote": "Free to generate and download STL, no account needed. A Maker Pro subscription adds STEP export and saved model configurations.",
       "platform": [
         "web"
       ],
       "outputs": [
-        "STL"
+        "STL",
+        "STEP"
       ],
       "multicolor": false,
       "accountRequired": false,
       "openSource": false,
-      "verifiedOn": "2026-09-25",
+      "verifiedOn": "2026-11-30",
       "ownedBySite": false
     },
     {
@@ -11612,6 +11613,32 @@
       "accountRequired": true,
       "openSource": true,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "phototostl",
+      "name": "PhotoToSTL",
+      "url": "https://phototostl.com/",
+      "page": "https://skipthecad.com/generators/phototostl/",
+      "category": "ai-3d",
+      "secondaryCategories": [
+        "image-relief",
+        "lithophanes",
+        "cookie-cutters"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Relief, lithophane, cookie cutter and logo tools free with no sign-up. AI 3D: 5 free credits for a preview; downloads need a plan, from $9.50 a month billed yearly (200 credits).",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "GLB"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-11-30",
       "ownedBySite": false
     },
     {
@@ -11930,6 +11957,80 @@
       "ownedBySite": false
     },
     {
+      "slug": "printaro-3d-map-generator",
+      "name": "Printaro 3D Map Generator",
+      "url": "https://printaro-tools.com/tools/3d-map-generator",
+      "page": "https://skipthecad.com/generators/printaro-3d-map-generator/",
+      "category": "maps-terrain",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no account.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "3MF",
+        "STL"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-01",
+      "ownedBySite": false
+    },
+    {
+      "slug": "printaro-qr-code",
+      "name": "Printaro QR Code Generator",
+      "url": "https://printaro-tools.com/tools/qr-code",
+      "page": "https://skipthecad.com/generators/printaro-qr-code/",
+      "category": "codes",
+      "secondaryCategories": [
+        "keychains",
+        "signs-text"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no account; a short ad may play before the download.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "3MF",
+        "STL"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-01",
+      "ownedBySite": false
+    },
+    {
+      "slug": "printaro-star-map",
+      "name": "Printaro Star Map Generator",
+      "url": "https://printaro-tools.com/tools/star-map",
+      "page": "https://skipthecad.com/generators/printaro-star-map/",
+      "category": "gifts",
+      "secondaryCategories": [
+        "signs-text",
+        "vases-lamps"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no account; a short ad may play before the download.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "3MF",
+        "STL"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-01",
+      "ownedBySite": false
+    },
+    {
       "slug": "printaro-tools",
       "name": "Printaro Tools",
       "url": "https://printaro-tools.com/",
@@ -12116,6 +12217,31 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "printmold",
+      "name": "Printmold",
+      "url": "https://printmold.com/en",
+      "page": "https://skipthecad.com/generators/printmold/",
+      "category": "mechanical",
+      "secondaryCategories": [
+        "customizers",
+        "vases-lamps"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Free: 3 downloads and 30 generations a week, with a mark on the parts. Plus $7.99, Pro $19.99, Studio $49.99 a month; selling casts needs Pro or Studio. No refunds.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-11-30",
       "ownedBySite": false
     },
     {
@@ -16561,6 +16687,30 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "zumen-shift",
+      "name": "ZUMEN SHIFT",
+      "url": "https://zumen-shift.com/en/",
+      "page": "https://skipthecad.com/generators/zumen-shift/",
+      "category": "mechanical",
+      "secondaryCategories": [
+        "ai-3d"
+      ],
+      "pricing": "paid",
+      "priceNote": "Free sample with six test drawings, no sign-up. Own drawings: plans from JPY 2,980 a month (50 points, about 6 to 10 parts) or a one-time 25 points for JPY 1,500. No refunds.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STEP",
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-11-30",
       "ownedBySite": false
     },
     {
