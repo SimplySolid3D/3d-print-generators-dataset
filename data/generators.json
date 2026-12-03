@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-12-01",
-  "count": 716,
+  "dateModified": "2026-12-02",
+  "count": 717,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -8861,6 +8861,31 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "microsas-qr-3d",
+      "name": "MicroSAS QR 3D",
+      "url": "https://www.microsas.tools/en/3d-qr-code/",
+      "page": "https://skipthecad.com/generators/microsas-qr-3d/",
+      "category": "codes",
+      "secondaryCategories": [
+        "keychains",
+        "signs-text"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no account, no download limit.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "3MF",
+        "STL"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-02",
       "ownedBySite": false
     },
     {

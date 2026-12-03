@@ -1,26 +1,26 @@
 # No-CAD 3D print generators: open dataset
 
-716 tools that turn a form, a photo or a line of text into a printable 3D file (STL, 3MF and more)
+717 tools that turn a form, a photo or a line of text into a printable 3D file (STL, 3MF and more)
 without CAD skills: lithophanes, Gridfinity bins, signs, keychains, terrain maps, AI text-to-3D and more.
 Every tool is listed and checked by hand on **[SkipTheCAD](https://skipthecad.com/)**, the directory of
 3D print generators. This repository mirrors that list as open data and is updated every day.
 
 - **JSON:** [`data/generators.json`](data/generators.json) (same file as https://skipthecad.com/generators.json)
 - **CSV:** [`data/generators.csv`](data/generators.csv) (one row per tool, lists joined with `;`)
-- **Last check of any listing:** 2026-12-01
+- **Last check of any listing:** 2026-12-02
 
 ## At a glance
 
 | | Tools | Share |
 | --- | ---: | ---: |
-| Free | 532 | 74% |
+| Free | 533 | 74% |
 | Freemium | 135 | 19% |
 | Paid | 49 | 7% |
-| Runs in a browser | 517 | 72% |
-| Exports STL | 634 | 89% |
-| Exports 3MF | 433 | 60% |
-| Multicolor | 243 | 34% |
-| No account needed | 372 | 52% |
+| Runs in a browser | 518 | 72% |
+| Exports STL | 635 | 89% |
+| Exports 3MF | 434 | 61% |
+| Multicolor | 244 | 34% |
+| No account needed | 373 | 52% |
 | Open source | 123 | 17% |
 
 More numbers per category: [skipthecad.com/stats](https://skipthecad.com/stats/).
@@ -34,7 +34,7 @@ More numbers per category: [skipthecad.com/stats](https://skipthecad.com/stats/)
 | [Boxes](https://skipthecad.com/category/boxes/) | 38 |
 | [Signs & Text](https://skipthecad.com/category/signs-text/) | 66 |
 | [Keychains](https://skipthecad.com/category/keychains/) | 31 |
-| [QR & NFC Codes](https://skipthecad.com/category/codes/) | 24 |
+| [QR & NFC Codes](https://skipthecad.com/category/codes/) | 25 |
 | [Maps & Terrain](https://skipthecad.com/category/maps-terrain/) | 40 |
 | [AI to 3D](https://skipthecad.com/category/ai-3d/) | 58 |
 | [Image to Relief](https://skipthecad.com/category/image-relief/) | 45 |
