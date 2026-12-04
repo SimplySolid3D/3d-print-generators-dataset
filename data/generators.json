@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-12-02",
-  "count": 717,
+  "dateModified": "2026-12-03",
+  "count": 719,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -3400,6 +3400,54 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-09-25",
+      "ownedBySite": false
+    },
+    {
+      "slug": "depthue-depth-map-generator",
+      "name": "Depthue Depth Map Generator",
+      "url": "https://depthue.com/tools/depth-map-generator/",
+      "page": "https://skipthecad.com/generators/depthue-depth-map-generator/",
+      "category": "image-relief",
+      "secondaryCategories": [
+        "ai-3d"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no account, no daily limit. DepthGen Pro desktop app $49.99 once (optional).",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "PNG"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-03",
+      "ownedBySite": false
+    },
+    {
+      "slug": "depthue-image-to-stl",
+      "name": "Depthue Image to STL",
+      "url": "https://depthue.com/tools/image-to-stl/",
+      "page": "https://skipthecad.com/generators/depthue-image-to-stl/",
+      "category": "image-relief",
+      "secondaryCategories": [
+        "lithophanes",
+        "gifts"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no account. DepthGen Pro desktop app $49.99 once (optional).",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-03",
       "ownedBySite": false
     },
     {
@@ -10090,7 +10138,7 @@
         "gifts"
       ],
       "pricing": "freemium",
-      "priceNote": "Flat plates free. Pro is a one-time in-app purchase in the Microsoft Store, USD 9.99 according to the maker.",
+      "priceNote": "Flat plates free. Pro is a one-time in-app purchase in the Microsoft Store, USD 9.99 in the US according to the maker; Pro shapes can be previewed for free.",
       "platform": [
         "windows"
       ],
@@ -10101,7 +10149,7 @@
       "multicolor": true,
       "accountRequired": false,
       "openSource": false,
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-03",
       "ownedBySite": false
     },
     {
@@ -14323,7 +14371,7 @@
         "gifts"
       ],
       "pricing": "paid",
-      "priceNote": "First model and preview free after sign-up; downloads are paid: one model from US$1.99, or packs of 30 credits for $7.99, 100 for $19.99, 300 for $44.99 (10 credits per model). Charged in Turkish lira.",
+      "priceNote": "First model $1.99 (creation and download). Credit packs from $5.49 for 30 credits (3 models) up to $129.99 for 1,000; 10 credits per model. No free personalized preview; sample STLs and the STL viewer are free.",
       "platform": [
         "web"
       ],
@@ -14335,7 +14383,7 @@
       "multicolor": true,
       "accountRequired": true,
       "openSource": false,
-      "verifiedOn": "2026-11-26",
+      "verifiedOn": "2026-12-03",
       "ownedBySite": false
     },
     {
