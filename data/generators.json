@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-12-03",
-  "count": 719,
+  "dateModified": "2026-12-04",
+  "count": 722,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -1820,6 +1820,27 @@
       "ownedBySite": false
     },
     {
+      "slug": "camo3d",
+      "name": "C.A.M.O.",
+      "url": "https://camo3d.app/",
+      "page": "https://skipthecad.com/generators/camo3d/",
+      "category": "customizers",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, no account; optional tips.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-04",
+      "ownedBySite": false
+    },
+    {
       "slug": "car-mount-phone-holder-generator",
       "name": "Car Mount Phone Holder Generator",
       "url": "https://nickelilltroll.github.io/car-mount-phone-holder-generator/",
@@ -3424,6 +3445,30 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-12-03",
+      "ownedBySite": false
+    },
+    {
+      "slug": "depthue-height-map-generator",
+      "name": "Depthue Height Map Generator",
+      "url": "https://depthue.com/tools/height-map-generator/",
+      "page": "https://skipthecad.com/generators/depthue-height-map-generator/",
+      "category": "maps-terrain",
+      "secondaryCategories": [
+        "image-relief"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no account.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "PNG"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-04",
       "ownedBySite": false
     },
     {
@@ -14384,6 +14429,31 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-12-03",
+      "ownedBySite": false
+    },
+    {
+      "slug": "stlitho",
+      "name": "Stlitho Lithophane Maker",
+      "url": "https://stlitho.org/lithophane-maker",
+      "page": "https://skipthecad.com/generators/stlitho/",
+      "category": "lithophanes",
+      "secondaryCategories": [
+        "image-relief",
+        "gifts"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Flat and arc lithophanes and reliefs up to 128 columns free, no account. Pro unlock $9.99 once (cylinder, lamp shade, more detail).",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-04",
       "ownedBySite": false
     },
     {
