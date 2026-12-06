@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-12-04",
-  "count": 722,
+  "dateModified": "2026-12-06",
+  "count": 730,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -635,6 +635,30 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-10-10",
+      "ownedBySite": false
+    },
+    {
+      "slug": "3dlogo",
+      "name": "3DLogo",
+      "url": "https://3dlogo.io/",
+      "page": "https://skipthecad.com/generators/3dlogo/",
+      "category": "signs-text",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "Editor and STL export free without an account, with a small tag mesh added to 3D files; Pro removes it at $12/month or $96/year (Dec 2026)",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "OBJ",
+        "GLB",
+        "USDZ"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-06",
       "ownedBySite": false
     },
     {
@@ -3421,6 +3445,31 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-09-25",
+      "ownedBySite": false
+    },
+    {
+      "slug": "depthmaphub-image-to-stl-relief",
+      "name": "DepthMapHub Photo to STL",
+      "url": "https://depthmaphub.com/",
+      "page": "https://skipthecad.com/generators/depthmaphub-image-to-stl-relief/",
+      "category": "image-relief",
+      "secondaryCategories": [
+        "lithophanes",
+        "gifts"
+      ],
+      "pricing": "paid",
+      "priceNote": "Free preview only (presets, 3 uploads, watermarked 8-bit PNG). STL from a $9.99 one-time pack of 30 credits; Maker Pro $15/month or $129/year; Studio $29/month (Dec 2026)",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "PNG"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-06",
       "ownedBySite": false
     },
     {
@@ -9542,6 +9591,29 @@
       "ownedBySite": false
     },
     {
+      "slug": "modelador3d-stl-splitter",
+      "name": "Modelador 3D STL Splitter",
+      "url": "https://modelador3d.com.br/cortador-stl",
+      "page": "https://skipthecad.com/generators/modelador3d-stl-splitter/",
+      "category": "mechanical",
+      "secondaryCategories": [
+        "customizers"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Classic splitter free (Dec 2026); the block cutter for large models is R$19.90 once per cut, with a free preview",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-06",
+      "ownedBySite": false
+    },
+    {
       "slug": "modelador3d-stl-texturizer",
       "name": "Modelador 3D STL Texturizer",
       "url": "https://modelador3d.com.br/texturizar",
@@ -13703,6 +13775,28 @@
       "ownedBySite": false
     },
     {
+      "slug": "slicedock-gridfinity-generator",
+      "name": "SliceDock Gridfinity Generator",
+      "url": "https://slicedock.com/gridfinity-generator/",
+      "page": "https://skipthecad.com/generators/slicedock-gridfinity-generator/",
+      "category": "storage",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Gridfinity tools free with no login (Dec 2026); an optional one-time Pass adds batch exports or removes ads",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-06",
+      "ownedBySite": false
+    },
+    {
       "slug": "sloyd",
       "name": "Sloyd",
       "url": "https://app.sloyd.ai/",
@@ -14429,6 +14523,75 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-12-03",
+      "ownedBySite": false
+    },
+    {
+      "slug": "stlify-lithophane-maker",
+      "name": "Stlify Lithophane Maker",
+      "url": "https://stlify.ai/lithophane-maker",
+      "page": "https://skipthecad.com/generators/stlify-lithophane-maker/",
+      "category": "lithophanes",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "free",
+      "priceNote": "Free with no sign-up and no limit (Dec 2026); Stlify's AI photo-to-3D service is paid separately",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-06",
+      "ownedBySite": false
+    },
+    {
+      "slug": "stlify-stl-editor",
+      "name": "Stlify STL Editor",
+      "url": "https://stlify.ai/stl-editor",
+      "page": "https://skipthecad.com/generators/stlify-stl-editor/",
+      "category": "customizers",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "free",
+      "priceNote": "Free with no sign-up (Dec 2026); Stlify's AI photo-to-3D service is paid separately",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-06",
+      "ownedBySite": false
+    },
+    {
+      "slug": "stlify-stl-splitter",
+      "name": "Stlify STL Splitter",
+      "url": "https://stlify.ai/stl-slicer",
+      "page": "https://skipthecad.com/generators/stlify-stl-splitter/",
+      "category": "mechanical",
+      "secondaryCategories": [
+        "customizers"
+      ],
+      "pricing": "free",
+      "priceNote": "Free with no sign-up (Dec 2026); Stlify's AI photo-to-3D service is paid separately",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-06",
       "ownedBySite": false
     },
     {
@@ -16232,6 +16395,29 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "videoto3d",
+      "name": "Video to 3D",
+      "url": "https://videoto3d.net/",
+      "page": "https://skipthecad.com/generators/videoto3d/",
+      "category": "ai-3d",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "One free Standard model after email verification (91 credits). Plans from $14.70/month for 2,210 credits; one-time packs from $44.25 for 5,256 credits (Dec 2026)",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "OBJ",
+        "GLB"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-06",
       "ownedBySite": false
     },
     {
