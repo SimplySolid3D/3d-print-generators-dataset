@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-12-06",
-  "count": 730,
+  "dateModified": "2026-12-07",
+  "count": 734,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -2312,6 +2312,50 @@
       "ownedBySite": false
     },
     {
+      "slug": "cookie-cutter-stl-generator",
+      "name": "Cookie Cutter STL Generator",
+      "url": "https://cookiecutterstlgenerator.com/",
+      "page": "https://skipthecad.com/generators/cookie-cutter-stl-generator/",
+      "category": "cookie-cutters",
+      "secondaryCategories": [],
+      "pricing": "paid",
+      "priceNote": "Free preview; each new STL costs 1 credit. Packs: 12 credits $4.99 (first purchase), 30 for $9.90, 80 for $19.90, one-time, never expire (Dec 2026)",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-07",
+      "ownedBySite": false
+    },
+    {
+      "slug": "cookie-cutter-stl-generator-stamp",
+      "name": "Block Letter Stamp STL Maker",
+      "url": "https://cookiecutterstlgenerator.com/3d-stamp-stl-generator/",
+      "page": "https://skipthecad.com/generators/cookie-cutter-stl-generator-stamp/",
+      "category": "cookie-cutters",
+      "secondaryCategories": [
+        "signs-text"
+      ],
+      "pricing": "free",
+      "priceNote": "Free with no account (Dec 2026); cutter downloads on the same site cost credits",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-07",
+      "ownedBySite": false
+    },
+    {
       "slug": "cookie-design-lab",
       "name": "Cookie Design Lab",
       "url": "https://www.cookiedesignlab.com/",
@@ -3861,6 +3905,28 @@
       "ownedBySite": false
     },
     {
+      "slug": "draweroo",
+      "name": "Draweroo",
+      "url": "https://draweroo.com/",
+      "page": "https://skipthecad.com/generators/draweroo/",
+      "category": "storage",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "Designer and all STL files free without an account; AI planner, photo measuring and tool tracing €2.99 per drawer, €5.99 for 3 drawers or €12/month, first AI plan free with an account (Dec 2026)",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-07",
+      "ownedBySite": false
+    },
+    {
       "slug": "drywall-anchor-with-opening-wings",
       "name": "Drywall Anchor with Opening Wings",
       "url": "https://makerworld.com/en/models/2440925-drywall-anchor-with-opening-wings",
@@ -5345,6 +5411,28 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "gridfinityplanner",
+      "name": "GridfinityPlanner",
+      "url": "https://gridfinityplanner.com/",
+      "page": "https://skipthecad.com/generators/gridfinityplanner/",
+      "category": "storage",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, no account, no watermark or export limit (Dec 2026)",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-07",
       "ownedBySite": false
     },
     {
@@ -9610,7 +9698,7 @@
       "multicolor": false,
       "accountRequired": false,
       "openSource": false,
-      "verifiedOn": "2026-12-06",
+      "verifiedOn": "2026-12-07",
       "ownedBySite": false
     },
     {
