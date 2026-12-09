@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-12-07",
-  "count": 734,
+  "dateModified": "2026-12-09",
+  "count": 736,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -2046,6 +2046,31 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-09-25",
+      "ownedBySite": false
+    },
+    {
+      "slug": "clicky3d",
+      "name": "Clicky3D Character Clicker",
+      "url": "https://clicky3d.com/",
+      "page": "https://skipthecad.com/generators/clicky3d/",
+      "category": "keychains",
+      "secondaryCategories": [
+        "gifts",
+        "image-relief"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Free for personal use with a small mark on the underside; Hobbyist Pass $39 once removes it; Seller Pro for selling prints $19/month, $149/year or $249 once (Dec 2026)",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "3MF",
+        "STL"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-09",
       "ownedBySite": false
     },
     {
@@ -6237,6 +6262,29 @@
       "ownedBySite": false
     },
     {
+      "slug": "imgtostl-org",
+      "name": "Img to STL (imgtostl.org)",
+      "url": "https://imgtostl.org/",
+      "page": "https://skipthecad.com/generators/imgtostl-org/",
+      "category": "ai-3d",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "paid",
+      "priceNote": "No free tier. Standard model 15 credits, High detail 25. Packs $5.99 for 75 credits, $13.99 for 195, $25.99 for 375; plans $19.99/month or $49.99/month (Dec 2026)",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-08",
+      "ownedBySite": false
+    },
+    {
       "slug": "inbraille",
       "name": "InBraille",
       "url": "https://inbraille.cienciaembarcada.com.br/",
@@ -9687,8 +9735,8 @@
       "secondaryCategories": [
         "customizers"
       ],
-      "pricing": "freemium",
-      "priceNote": "Classic splitter free (Dec 2026); the block cutter for large models is R$19.90 once per cut, with a free preview",
+      "pricing": "free",
+      "priceNote": "Free: the classic splitter and the block cutter for large models, including the full STL ZIP (Dec 2026)",
       "platform": [
         "web"
       ],
@@ -9698,7 +9746,7 @@
       "multicolor": false,
       "accountRequired": false,
       "openSource": false,
-      "verifiedOn": "2026-12-07",
+      "verifiedOn": "2026-12-08",
       "ownedBySite": false
     },
     {

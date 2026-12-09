@@ -1,26 +1,26 @@
 # No-CAD 3D print generators: open dataset
 
-734 tools that turn a form, a photo or a line of text into a printable 3D file (STL, 3MF and more)
+736 tools that turn a form, a photo or a line of text into a printable 3D file (STL, 3MF and more)
 without CAD skills: lithophanes, Gridfinity bins, signs, keychains, terrain maps, AI text-to-3D and more.
 Every tool is listed and checked by hand on **[SkipTheCAD](https://skipthecad.com/)**, the directory of
 3D print generators. This repository mirrors that list as open data and is updated every day.
 
 - **JSON:** [`data/generators.json`](data/generators.json) (same file as https://skipthecad.com/generators.json)
 - **CSV:** [`data/generators.csv`](data/generators.csv) (one row per tool, lists joined with `;`)
-- **Last check of any listing:** 2026-12-07
+- **Last check of any listing:** 2026-12-09
 
 ## At a glance
 
 | | Tools | Share |
 | --- | ---: | ---: |
-| Free | 543 | 74% |
+| Free | 544 | 74% |
 | Freemium | 140 | 19% |
-| Paid | 51 | 7% |
-| Runs in a browser | 535 | 73% |
-| Exports STL | 651 | 89% |
-| Exports 3MF | 439 | 60% |
-| Multicolor | 246 | 34% |
-| No account needed | 387 | 53% |
+| Paid | 52 | 7% |
+| Runs in a browser | 537 | 73% |
+| Exports STL | 653 | 89% |
+| Exports 3MF | 440 | 60% |
+| Multicolor | 247 | 34% |
+| No account needed | 388 | 53% |
 | Open source | 123 | 17% |
 
 More numbers per category: [skipthecad.com/stats](https://skipthecad.com/stats/).
@@ -33,10 +33,10 @@ More numbers per category: [skipthecad.com/stats](https://skipthecad.com/stats/)
 | [Storage](https://skipthecad.com/category/storage/) | 77 |
 | [Boxes](https://skipthecad.com/category/boxes/) | 38 |
 | [Signs & Text](https://skipthecad.com/category/signs-text/) | 67 |
-| [Keychains](https://skipthecad.com/category/keychains/) | 31 |
+| [Keychains](https://skipthecad.com/category/keychains/) | 32 |
 | [QR & NFC Codes](https://skipthecad.com/category/codes/) | 25 |
 | [Maps & Terrain](https://skipthecad.com/category/maps-terrain/) | 41 |
-| [AI to 3D](https://skipthecad.com/category/ai-3d/) | 59 |
+| [AI to 3D](https://skipthecad.com/category/ai-3d/) | 60 |
 | [Image to Relief](https://skipthecad.com/category/image-relief/) | 48 |
 | [Cookie Cutters](https://skipthecad.com/category/cookie-cutters/) | 21 |
 | [Vases & Lamps](https://skipthecad.com/category/vases-lamps/) | 39 |
