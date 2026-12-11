@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-12-09",
-  "count": 738,
+  "dateModified": "2026-12-11",
+  "count": 744,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -4428,6 +4428,30 @@
       "ownedBySite": false
     },
     {
+      "slug": "figura3d",
+      "name": "Figura 3D",
+      "url": "https://figura3d.ai/",
+      "page": "https://skipthecad.com/generators/figura3d/",
+      "category": "ai-3d",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "paid",
+      "priceNote": "Free preview. Print-at-home files $15 per design; the first one is free if you leave your email address. Printed figurines from $55 plus $19 shipping.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "3MF",
+        "GLB"
+      ],
+      "multicolor": true,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-11",
+      "ownedBySite": false
+    },
+    {
       "slug": "filament-painter",
       "name": "Filament Painter",
       "url": "https://painter.vec4.ca/",
@@ -5615,6 +5639,29 @@
       "accountRequired": false,
       "openSource": true,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "helocator-lithophane-maker",
+      "name": "Helocator Lithophane Maker",
+      "url": "https://helocator.com/lithophane-maker",
+      "page": "https://skipthecad.com/generators/helocator-lithophane-maker/",
+      "category": "lithophanes",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up; the page has Amazon affiliate links.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-11",
       "ownedBySite": false
     },
     {
@@ -7784,6 +7831,51 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "makegridfinity",
+      "name": "MakeGridfinity",
+      "url": "https://makegridfinity.cc/",
+      "page": "https://skipthecad.com/generators/makegridfinity/",
+      "category": "storage",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "Single tiles, bins, cutout trays, a starter plate ZIP and the CSV parts list are free with no account. The full-drawer ZIP export costs $9.99 once (Full-Drawer Pack) or $6.99 a month (Maker Pro).",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-11",
+      "ownedBySite": false
+    },
+    {
+      "slug": "makemeshes",
+      "name": "makemeshes",
+      "url": "https://makemeshes.com/text-to-3d-print",
+      "page": "https://skipthecad.com/generators/makemeshes/",
+      "category": "ai-3d",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "Free plan with 30 credits a month and one free print test per new account; a print costs 5 credits from a prompt or 2 from a mesh. Pro $5/month (200 credits), Studio $15/month (800), Max $29/month (2,000), 20% off yearly, or one-time packs from $5 for 200 credits. In December 2026 every signed-in account gets one free print a day until 31 December.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF",
+        "GLB"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-11",
       "ownedBySite": false
     },
     {
@@ -12330,6 +12422,30 @@
       "ownedBySite": false
     },
     {
+      "slug": "printaro-image-to-3mf",
+      "name": "Printaro Image to 3MF",
+      "url": "https://printaro-tools.com/convert/image-to-3mf",
+      "page": "https://skipthecad.com/generators/printaro-image-to-3mf/",
+      "category": "image-relief",
+      "secondaryCategories": [
+        "keychains"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no account. A short ad or a two-minute wait before each download.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "3MF",
+        "STL"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-11",
+      "ownedBySite": false
+    },
+    {
       "slug": "printaro-qr-code",
       "name": "Printaro QR Code Generator",
       "url": "https://printaro-tools.com/tools/qr-code",
@@ -12391,7 +12507,7 @@
         "mechanical"
       ],
       "pricing": "free",
-      "priceNote": "Free with no account; donations through Ko-fi. Printaro also sells custom prints.",
+      "priceNote": "Free with no account; a short ad may play before a download. Donations through Ko-fi. Printaro also sells custom prints.",
       "platform": [
         "web"
       ],
@@ -12402,7 +12518,7 @@
       "multicolor": true,
       "accountRequired": false,
       "openSource": false,
-      "verifiedOn": "2026-11-05",
+      "verifiedOn": "2026-12-11",
       "ownedBySite": false
     },
     {
@@ -14824,6 +14940,30 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-11-24",
+      "ownedBySite": false
+    },
+    {
+      "slug": "stlpal-text-to-stl",
+      "name": "STLPal Text to STL",
+      "url": "https://stlpal.com/text-to-stl/",
+      "page": "https://skipthecad.com/generators/stlpal-text-to-stl/",
+      "category": "signs-text",
+      "secondaryCategories": [
+        "keychains"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no account; the site shows ads.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-11",
       "ownedBySite": false
     },
     {
