@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-12-11",
-  "count": 744,
+  "dateModified": "2026-12-12",
+  "count": 746,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -14755,6 +14755,29 @@
       "ownedBySite": false
     },
     {
+      "slug": "stlcarve",
+      "name": "STLCarve",
+      "url": "https://stlcarve.com/",
+      "page": "https://skipthecad.com/generators/stlcarve/",
+      "category": "image-relief",
+      "secondaryCategories": [
+        "signs-text"
+      ],
+      "pricing": "free",
+      "priceNote": "The logo relief and STL inspector are free with no account. A paid photo-to-3D pack is announced but not open yet.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-12",
+      "ownedBySite": false
+    },
+    {
       "slug": "stlgears",
       "name": "STLGears",
       "url": "https://stlgears.com/",
@@ -15149,6 +15172,31 @@
       "accountRequired": false,
       "openSource": true,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "svgtofab",
+      "name": "SVGtoFab",
+      "url": "https://svgtofab.com/",
+      "page": "https://skipthecad.com/generators/svgtofab/",
+      "category": "image-relief",
+      "secondaryCategories": [
+        "signs-text",
+        "keychains"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Single-color STL and DXF free and unlimited, no account. Multicolor 3MF $4.99 per file or $7.99 a month. 14-day refund.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-12",
       "ownedBySite": false
     },
     {
