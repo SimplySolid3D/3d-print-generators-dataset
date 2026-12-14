@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-12-12",
-  "count": 746,
+  "dateModified": "2026-12-14",
+  "count": 757,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -1264,6 +1264,30 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "bamba-objects-forest-house",
+      "name": "Forest House by Bamba Objects",
+      "url": "https://bamba-objects.workspace-998675.chatgpt.site/winter",
+      "page": "https://skipthecad.com/generators/bamba-objects-forest-house/",
+      "category": "gifts",
+      "secondaryCategories": [
+        "signs-text"
+      ],
+      "pricing": "free",
+      "priceNote": "Free for personal printing and gifts, no account",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-14",
       "ownedBySite": false
     },
     {
@@ -5620,6 +5644,29 @@
       "ownedBySite": false
     },
     {
+      "slug": "groovefig",
+      "name": "GrooveFig",
+      "url": "https://pipbench.pages.dev/groovefig/",
+      "page": "https://skipthecad.com/generators/groovefig/",
+      "category": "cookie-cutters",
+      "secondaryCategories": [
+        "image-relief"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Free for personal use and tests, no account. Maker license €9 once for selling rollers, stamps and clay pieces.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-14",
+      "ownedBySite": false
+    },
+    {
       "slug": "gsi-maps-3d",
       "name": "GSI Maps 3D (Chiriin Chizu 3D)",
       "url": "https://maps.gsi.go.jp/",
@@ -6444,6 +6491,31 @@
       "ownedBySite": false
     },
     {
+      "slug": "inkbauble",
+      "name": "InkBauble",
+      "url": "https://inkbauble.pages.dev/",
+      "page": "https://skipthecad.com/generators/inkbauble/",
+      "category": "gifts",
+      "secondaryCategories": [
+        "image-relief"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Free for personal projects and gifts, no account. Maker license €8 once for selling finished ornaments.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "SVG",
+        "PNG"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-14",
+      "ownedBySite": false
+    },
+    {
       "slug": "instantmesh",
       "name": "InstantMesh",
       "url": "https://huggingface.co/spaces/TencentARC/InstantMesh",
@@ -7080,6 +7152,28 @@
       "ownedBySite": false
     },
     {
+      "slug": "koramesh-lithophane-maker",
+      "name": "KoraMesh Lithophane Maker",
+      "url": "https://koramesh.com/tools/lithophane-maker",
+      "page": "https://skipthecad.com/generators/koramesh-lithophane-maker/",
+      "category": "lithophanes",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free STL and 3MF downloads with no account",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-14",
+      "ownedBySite": false
+    },
+    {
       "slug": "krea-3d",
       "name": "Krea 3D",
       "url": "https://www.krea.ai/3d",
@@ -7649,6 +7743,30 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-09-25",
+      "ownedBySite": false
+    },
+    {
+      "slug": "lumilocket",
+      "name": "LumiLocket",
+      "url": "https://pipbench.pages.dev/lumilocket/",
+      "page": "https://skipthecad.com/generators/lumilocket/",
+      "category": "lithophanes",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Free for personal use and testing, no account. Shop license €12 once for selling physical ornaments.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "PNG"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-14",
       "ownedBySite": false
     },
     {
@@ -9350,6 +9468,30 @@
       "ownedBySite": false
     },
     {
+      "slug": "miniforge-birth-letter-studio",
+      "name": "MiniForge Birth Letter Studio",
+      "url": "https://tools.miniforge.io/birth-letter-studio",
+      "page": "https://skipthecad.com/generators/miniforge-birth-letter-studio/",
+      "category": "gifts",
+      "secondaryCategories": [
+        "signs-text"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Free for personal use, 5 designs a day with a Google sign-in; the DIAMOND tier on Patreon allows commercial use",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-14",
+      "ownedBySite": false
+    },
+    {
       "slug": "miniforge-clicker-studio",
       "name": "MiniForge Clicker Studio",
       "url": "https://tools.miniforge.io/clicker",
@@ -9935,6 +10077,30 @@
       "ownedBySite": false
     },
     {
+      "slug": "modelfy-3d",
+      "name": "Modelfy 3D",
+      "url": "https://modelfy.art/",
+      "page": "https://skipthecad.com/generators/modelfy-3d/",
+      "category": "ai-3d",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "Free: 5 welcome credits, Standard quality, GLB downloads, models under CC BY 4.0. Pro $9.90 a month (1,000 credits) and Max $19.90 a month (4,000 credits) during a 50% launch sale, normally $15 and $39; these add STL, OBJ and USDZ and a commercial license.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "OBJ",
+        "GLB",
+        "USDZ"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-14",
+      "ownedBySite": false
+    },
+    {
       "slug": "modly",
       "name": "Modly",
       "url": "https://modly3d.app/",
@@ -10097,6 +10263,30 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-10-10",
+      "ownedBySite": false
+    },
+    {
+      "slug": "motelmint",
+      "name": "MotelMint",
+      "url": "https://motelmint.pages.dev/",
+      "page": "https://skipthecad.com/generators/motelmint/",
+      "category": "keychains",
+      "secondaryCategories": [
+        "signs-text"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Single tags free, no account. Batch Studio €9 once for up to 100 names at a time.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "SVG"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-14",
       "ownedBySite": false
     },
     {
@@ -11736,6 +11926,31 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-09-25",
+      "ownedBySite": false
+    },
+    {
+      "slug": "partbuddy",
+      "name": "PartBuddy",
+      "url": "https://partbuddy.github.io/",
+      "page": "https://skipthecad.com/generators/partbuddy/",
+      "category": "mechanical",
+      "secondaryCategories": [
+        "ai-3d"
+      ],
+      "pricing": "free",
+      "priceNote": "Free and open source (GPL-3.0); you need your own AI plan or a local model, plus the free SolidCraft engine",
+      "platform": [
+        "windows"
+      ],
+      "outputs": [
+        "3MF",
+        "STL",
+        "STEP"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": true,
+      "verifiedOn": "2026-12-14",
       "ownedBySite": false
     },
     {
@@ -13439,7 +13654,30 @@
       "multicolor": false,
       "accountRequired": false,
       "openSource": false,
-      "verifiedOn": "2026-09-25",
+      "verifiedOn": "2026-12-14",
+      "ownedBySite": false
+    },
+    {
+      "slug": "quickstl-heightmap-to-terrain",
+      "name": "QuickSTL Heightmap to Terrain",
+      "url": "https://quickstl.app/heightmap-to-stl",
+      "page": "https://skipthecad.com/generators/quickstl-heightmap-to-terrain/",
+      "category": "maps-terrain",
+      "secondaryCategories": [
+        "image-relief"
+      ],
+      "pricing": "free",
+      "priceNote": "Free STL downloads with no account",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-14",
       "ownedBySite": false
     },
     {
@@ -13450,7 +13688,8 @@
       "category": "image-relief",
       "secondaryCategories": [
         "lithophanes",
-        "maps-terrain"
+        "keychains",
+        "signs-text"
       ],
       "pricing": "free",
       "priceNote": "Free STL downloads with no sign-up; the site's FAQ says there is no paywall, subscription or watermark, and no paid tier was seen",
@@ -13463,7 +13702,7 @@
       "multicolor": false,
       "accountRequired": false,
       "openSource": false,
-      "verifiedOn": "2026-09-26",
+      "verifiedOn": "2026-12-14",
       "ownedBySite": false
     },
     {
@@ -14987,6 +15226,28 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-12-11",
+      "ownedBySite": false
+    },
+    {
+      "slug": "stlsplitter",
+      "name": "STL Splitter",
+      "url": "https://stlsplitter.com/",
+      "page": "https://skipthecad.com/generators/stlsplitter/",
+      "category": "mechanical",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "Free splitting up to 200 MB, no account, no piece limit and no watermark. Pro $29 once adds puzzle joints, files up to 1 GB, part labels and plate layout.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-14",
       "ownedBySite": false
     },
     {
