@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-12-14",
-  "count": 757,
+  "dateModified": "2026-12-15",
+  "count": 802,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -826,6 +826,52 @@
       "ownedBySite": false
     },
     {
+      "slug": "adapt-o-matic",
+      "name": "Jay's Adapt~O~Matic",
+      "url": "https://brainright.com/adapt-o-matic/",
+      "page": "https://skipthecad.com/generators/adapt-o-matic/",
+      "category": "mechanical",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, no account, runs in your browser",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "STEP"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
+      "slug": "addercad-free-generators",
+      "name": "AdderCAD free generators",
+      "url": "https://addercad.com/tools",
+      "page": "https://skipthecad.com/generators/addercad-free-generators/",
+      "category": "mechanical",
+      "secondaryCategories": [
+        "storage"
+      ],
+      "pricing": "free",
+      "priceNote": "Generators free with no account; the separate AdderCAD Studio AI app is USD 10/month or top-ups from USD 5",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "STEP"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
       "slug": "ai-stl-generator",
       "name": "AI STL Generator",
       "url": "https://aistlgenerator.com/",
@@ -985,30 +1031,6 @@
       ],
       "multicolor": false,
       "accountRequired": false,
-      "openSource": false,
-      "verifiedOn": "2026-09-26",
-      "ownedBySite": false
-    },
-    {
-      "slug": "alpha3d",
-      "name": "Alpha3D",
-      "url": "https://www.alpha3d.io/",
-      "page": "https://skipthecad.com/generators/alpha3d/",
-      "category": "ai-3d",
-      "secondaryCategories": [],
-      "pricing": "paid",
-      "priceNote": "No free tier. Tester €5/month (90 credits, downloads included, High-Res only); Basic €16/month (1,000 credits, adds Smart Topology, low-poly and ultra high-res); Creator is €50/month on the pricing page but €100 in the FAQ; Creator Pro €150/month; 20% off yearly. A print generation costs 24 credits and each STL conversion 12.",
-      "platform": [
-        "web"
-      ],
-      "outputs": [
-        "STL",
-        "OBJ",
-        "GLB",
-        "FBX"
-      ],
-      "multicolor": false,
-      "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-09-26",
       "ownedBySite": false
@@ -1312,6 +1334,30 @@
       "ownedBySite": false
     },
     {
+      "slug": "basket-configurator-piodeer",
+      "name": "Basket Configurator (piodeer)",
+      "url": "https://makerworld.com/en/models/1752285-basket-configurator",
+      "page": "https://skipthecad.com/generators/basket-configurator-piodeer/",
+      "category": "storage",
+      "secondaryCategories": [
+        "boxes"
+      ],
+      "pricing": "free",
+      "priceNote": "Free; MakerWorld login needed",
+      "platform": [
+        "makerworld"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
       "slug": "beadrelief",
       "name": "BeadRelief",
       "url": "https://pgp00.github.io/beadrelief/",
@@ -1473,6 +1519,75 @@
       "accountRequired": false,
       "openSource": true,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "birdhouse-o-matic",
+      "name": "Jay's Birdhouse~O~Matic",
+      "url": "https://brainright.com/birdhouse-o-matic/",
+      "page": "https://skipthecad.com/generators/birdhouse-o-matic/",
+      "category": "boxes",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no account, runs in your browser",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "STEP"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
+      "slug": "blindcraft-cad",
+      "name": "BlindCraft CAD",
+      "url": "https://saarikor.github.io/blind-stl-generator/",
+      "page": "https://skipthecad.com/generators/blindcraft-cad/",
+      "category": "signs-text",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, open source (MIT), no sign-up",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "3MF",
+        "STL"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": true,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
+      "slug": "borderbuilder",
+      "name": "BorderBuilder",
+      "url": "https://elusid108.github.io/BorderBuilder/",
+      "page": "https://skipthecad.com/generators/borderbuilder/",
+      "category": "gifts",
+      "secondaryCategories": [
+        "lithophanes"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, open source (Apache-2.0), no sign-up",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": true,
+      "verifiedOn": "2026-12-15",
       "ownedBySite": false
     },
     {
@@ -1959,29 +2074,6 @@
       "ownedBySite": false
     },
     {
-      "slug": "caustic-lens-generator-yunyi-zhu",
-      "name": "Caustic Lens Generator (Yunyi Zhu)",
-      "url": "https://yunyi-zhu.github.io/caustic-browser-app/",
-      "page": "https://skipthecad.com/generators/caustic-lens-generator-yunyi-zhu/",
-      "category": "image-relief",
-      "secondaryCategories": [
-        "lithophanes"
-      ],
-      "pricing": "free",
-      "priceNote": "Free, no account, runs in your browser",
-      "platform": [
-        "web"
-      ],
-      "outputs": [
-        "OBJ"
-      ],
-      "multicolor": false,
-      "accountRequired": false,
-      "openSource": false,
-      "verifiedOn": "2026-10-13",
-      "ownedBySite": false
-    },
-    {
       "slug": "chainmail-customizable-tool",
       "name": "Chainmail - Customizable Tool",
       "url": "https://makerworld.com/en/models/1303278-chainmail-customizable-tool",
@@ -2070,6 +2162,53 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-09-25",
+      "ownedBySite": false
+    },
+    {
+      "slug": "clamshell-studio",
+      "name": "Clamshell Studio",
+      "url": "https://mohawkwarriors.github.io/enclosure-generator/",
+      "page": "https://skipthecad.com/generators/clamshell-studio/",
+      "category": "boxes",
+      "secondaryCategories": [
+        "mechanical"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no account, runs in your browser",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "STEP"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
+      "slug": "clay-roller",
+      "name": "Clay Roller (sh0ty)",
+      "url": "https://sh0tybumbati.github.io/clay-roller/",
+      "page": "https://skipthecad.com/generators/clay-roller/",
+      "category": "cookie-cutters",
+      "secondaryCategories": [
+        "customizers"
+      ],
+      "pricing": "free",
+      "priceNote": "Free and open source, no account",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": true,
+      "verifiedOn": "2026-12-15",
       "ownedBySite": false
     },
     {
@@ -2164,29 +2303,6 @@
       "multicolor": true,
       "accountRequired": false,
       "openSource": true,
-      "verifiedOn": "2026-09-25",
-      "ownedBySite": false
-    },
-    {
-      "slug": "codestostl",
-      "name": "CodesToSTL",
-      "url": "https://codestostl.com/",
-      "page": "https://skipthecad.com/generators/codestostl/",
-      "category": "codes",
-      "secondaryCategories": [
-        "keychains"
-      ],
-      "pricing": "free",
-      "priceNote": "Free, non-profit tool; generated designs may not be sold",
-      "platform": [
-        "web"
-      ],
-      "outputs": [
-        "STL"
-      ],
-      "multicolor": false,
-      "accountRequired": false,
-      "openSource": false,
       "verifiedOn": "2026-09-25",
       "ownedBySite": false
     },
@@ -2892,6 +3008,31 @@
       "ownedBySite": false
     },
     {
+      "slug": "custom-text-embosser-hinged-press",
+      "name": "Custom Text Embosser (MaDe in Rome)",
+      "url": "https://makerworld.com/en/models/3444960-custom-text-embosser-print-in-place-hinged-press",
+      "page": "https://skipthecad.com/generators/custom-text-embosser-hinged-press/",
+      "category": "cookie-cutters",
+      "secondaryCategories": [
+        "signs-text",
+        "gifts"
+      ],
+      "pricing": "free",
+      "priceNote": "Free; MakerWorld login needed to customize and download",
+      "platform": [
+        "makerworld"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
       "slug": "customisable-propeller-generator",
       "name": "Customisable Propeller Generator",
       "url": "https://makerworld.com/en/models/480652-customisable-propeller-generator",
@@ -3310,6 +3451,30 @@
       "ownedBySite": false
     },
     {
+      "slug": "customizable-swirl-sink-filter",
+      "name": "Customizable Swirl Sink Filter (ilmanu)",
+      "url": "https://makerworld.com/en/models/3179917-customizable-swirl-sink-filter",
+      "page": "https://skipthecad.com/generators/customizable-swirl-sink-filter/",
+      "category": "customizers",
+      "secondaryCategories": [
+        "mechanical"
+      ],
+      "pricing": "free",
+      "priceNote": "Free; MakerWorld login needed",
+      "platform": [
+        "makerworld"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
       "slug": "customizable-text-stamp-yumi-raven",
       "name": "Customizable Text Stamp (Yumi_Raven)",
       "url": "https://makerworld.com/en/models/3015256-customizable-text-stamp-clay-soap-leather-ink",
@@ -3539,6 +3704,30 @@
       "openSource": false,
       "verifiedOn": "2026-09-25",
       "ownedBySite": false
+    },
+    {
+      "slug": "decorative-tile-generator-simplysolid3d",
+      "name": "Fully Customizable Decorative Tile Generator",
+      "url": "https://makerworld.com/en/models/2773709-fully-customizable-decorative-tile-generator",
+      "page": "https://skipthecad.com/generators/decorative-tile-generator-simplysolid3d/",
+      "category": "signs-text",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "free",
+      "priceNote": "Free on MakerWorld; customizing and downloading need a free Bambu Lab account",
+      "platform": [
+        "makerworld"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": true
     },
     {
       "slug": "depthmaphub-image-to-stl-relief",
@@ -4247,6 +4436,28 @@
       "ownedBySite": false
     },
     {
+      "slug": "equation-driven-pot-designer",
+      "name": "Equation-Driven Pot Designer",
+      "url": "https://arkadiraf.github.io/Equation-Driven-Pots/",
+      "page": "https://skipthecad.com/generators/equation-driven-pot-designer/",
+      "category": "vases-lamps",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, open source, no sign-up",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": true,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
       "slug": "esp32-box-builder",
       "name": "ESP32 Box Builder",
       "url": "https://timiliris.github.io/esp32-box/builder.html",
@@ -4520,6 +4731,30 @@
       "ownedBySite": false
     },
     {
+      "slug": "fingerprint-grips",
+      "name": "Fingerprint Grips",
+      "url": "https://jirathip-dev.github.io/fingerprint-grips/",
+      "page": "https://skipthecad.com/generators/fingerprint-grips/",
+      "category": "customizers",
+      "secondaryCategories": [
+        "mechanical"
+      ],
+      "pricing": "free",
+      "priceNote": "Free and open source, no account",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "STEP"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": true,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
       "slug": "flat-hinges-generator",
       "name": "Flat Hinges Generator",
       "url": "https://makerworld.com/en/models/2267668-flat-hinges-generator-just-another-kind-of-hinge",
@@ -4612,6 +4847,29 @@
       "ownedBySite": false
     },
     {
+      "slug": "foldable-under-desk-cup-holder",
+      "name": "Parametric Foldable Under-Desk Cup Holder",
+      "url": "https://makerworld.com/en/models/2802730-parametric-foldable-under-desk-cup-holder",
+      "page": "https://skipthecad.com/generators/foldable-under-desk-cup-holder/",
+      "category": "mechanical",
+      "secondaryCategories": [
+        "storage"
+      ],
+      "pricing": "free",
+      "priceNote": "Free; MakerWorld login needed",
+      "platform": [
+        "makerworld"
+      ],
+      "outputs": [
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
       "slug": "follow-your-focus",
       "name": "Follow Your Focus",
       "url": "https://www.followyourfocus.xyz/",
@@ -4681,31 +4939,6 @@
       "ownedBySite": false
     },
     {
-      "slug": "formo",
-      "name": "Formo",
-      "url": "https://formoapp.com/",
-      "page": "https://skipthecad.com/generators/formo/",
-      "category": "ai-3d",
-      "secondaryCategories": [
-        "mechanical"
-      ],
-      "pricing": "freemium",
-      "priceNote": "10 free credits on sign-up, 1 credit per generation or edit; $5/month for 75 credits or $10/month for 200, unused credits stay on the account; parametric templates are free without an account",
-      "platform": [
-        "web"
-      ],
-      "outputs": [
-        "STL",
-        "3MF",
-        "STEP"
-      ],
-      "multicolor": false,
-      "accountRequired": true,
-      "openSource": false,
-      "verifiedOn": "2026-10-25",
-      "ownedBySite": false
-    },
-    {
       "slug": "fractions-made-fun-customizable",
       "name": "Fractions Made Fun (Customizable)",
       "url": "https://makerworld.com/en/models/2550318-fractions-made-fun-customizable",
@@ -4772,6 +5005,29 @@
       "accountRequired": false,
       "openSource": true,
       "verifiedOn": "2026-10-10",
+      "ownedBySite": false
+    },
+    {
+      "slug": "garage-storage-hub-drawer-tray-generator",
+      "name": "Tool Drawer Tray Generator (Garage Storage Hub)",
+      "url": "https://garagestoragehub.com/worksheets/drawer-tray-generator/",
+      "page": "https://skipthecad.com/generators/garage-storage-hub-drawer-tray-generator/",
+      "category": "storage",
+      "secondaryCategories": [
+        "boxes"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up, runs on your device",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
       "ownedBySite": false
     },
     {
@@ -4887,6 +5143,28 @@
       "accountRequired": false,
       "openSource": true,
       "verifiedOn": "2026-11-05",
+      "ownedBySite": false
+    },
+    {
+      "slug": "gears2-gear-generator",
+      "name": "Gear Generator (gears2)",
+      "url": "https://yahya-tamur.github.io/gears2/",
+      "page": "https://skipthecad.com/generators/gears2-gear-generator/",
+      "category": "mechanical",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, no account, runs in your browser",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "STEP"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
       "ownedBySite": false
     },
     {
@@ -5171,6 +5449,30 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-10-30",
+      "ownedBySite": false
+    },
+    {
+      "slug": "goodprints3d-model-maker",
+      "name": "GoodPrints3D Model Maker",
+      "url": "https://www.goodprints3d.com/pages/model-maker",
+      "page": "https://skipthecad.com/generators/goodprints3d-model-maker/",
+      "category": "customizers",
+      "secondaryCategories": [
+        "storage",
+        "mechanical"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no account, renders on your device",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
       "ownedBySite": false
     },
     {
@@ -5465,6 +5767,29 @@
       "ownedBySite": false
     },
     {
+      "slug": "gridfinitybingenerator",
+      "name": "Gridfinity Bin Generator (gridfinitybingenerator.com)",
+      "url": "https://gridfinitybingenerator.com/",
+      "page": "https://skipthecad.com/generators/gridfinitybingenerator/",
+      "category": "storage",
+      "secondaryCategories": [
+        "boxes"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up, runs on your device",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
       "slug": "gridfinitycreator",
       "name": "GridfinityCreator",
       "url": "https://gridfinity.bouwens.co/",
@@ -5686,6 +6011,28 @@
       "accountRequired": false,
       "openSource": true,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "heisel-parametric-box-generator",
+      "name": "Parametric Box Generator (Heisel)",
+      "url": "https://box.heisel.one/",
+      "page": "https://skipthecad.com/generators/heisel-parametric-box-generator/",
+      "category": "boxes",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, no account, runs in your browser",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "STEP"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
       "ownedBySite": false
     },
     {
@@ -6680,6 +7027,30 @@
       "ownedBySite": false
     },
     {
+      "slug": "jigsaw-puzzle-generator-krypt-classic",
+      "name": "Jigsaw Puzzle Generator (Krypt & Classic)",
+      "url": "https://makerworld.com/en/models/2742934-jigsaw-puzzle-generator-krypt-classic",
+      "page": "https://skipthecad.com/generators/jigsaw-puzzle-generator-krypt-classic/",
+      "category": "puzzles-games",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "free",
+      "priceNote": "Free on MakerWorld; customizing and downloading need a free Bambu Lab account",
+      "platform": [
+        "makerworld"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": true
+    },
+    {
       "slug": "jigsawmake-3d-puzzle-maker",
       "name": "JigsawMake 3D Printable Puzzle Maker",
       "url": "https://jigsawmake.com/",
@@ -7224,29 +7595,6 @@
       "ownedBySite": false
     },
     {
-      "slug": "lamp-shade-designer-j0nas",
-      "name": "Lamp Shade Designer",
-      "url": "https://j0nas.github.io/lamp-shade-designer/",
-      "page": "https://skipthecad.com/generators/lamp-shade-designer-j0nas/",
-      "category": "vases-lamps",
-      "secondaryCategories": [],
-      "pricing": "free",
-      "priceNote": "Free, no account",
-      "platform": [
-        "web"
-      ],
-      "outputs": [
-        "STL",
-        "3MF",
-        "STEP"
-      ],
-      "multicolor": true,
-      "accountRequired": false,
-      "openSource": false,
-      "verifiedOn": "2026-10-13",
-      "ownedBySite": false
-    },
-    {
       "slug": "lampmaker-app",
       "name": "Lamp Maker",
       "url": "https://lampmaker.app/",
@@ -7309,6 +7657,30 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "large-kumiko-frame-generator",
+      "name": "Large Kumiko Frame Generator (Paper View)",
+      "url": "https://makerworld.com/en/models/1614814-large-kumiko-frame-generator",
+      "page": "https://skipthecad.com/generators/large-kumiko-frame-generator/",
+      "category": "customizers",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Free with a MakerWorld login; Paper View's Patreon commercial tier adds source files and selling rights (price not shown on the model page)",
+      "platform": [
+        "makerworld"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
       "ownedBySite": false
     },
     {
@@ -7499,6 +7871,31 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-09-25",
+      "ownedBySite": false
+    },
+    {
+      "slug": "lithobox-creator",
+      "name": "Lithobox Creator",
+      "url": "https://lithobox.app/",
+      "page": "https://skipthecad.com/generators/lithobox-creator/",
+      "category": "lithophanes",
+      "secondaryCategories": [
+        "vases-lamps",
+        "gifts"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, open source, no sign-up",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "3MF",
+        "STL"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": true,
+      "verifiedOn": "2026-12-15",
       "ownedBySite": false
     },
     {
@@ -7820,6 +8217,102 @@
       "ownedBySite": false
     },
     {
+      "slug": "lyramaker-3d-city-map",
+      "name": "3D City Map (LyraMaker)",
+      "url": "https://lyramaker.com/products/city-map/",
+      "page": "https://skipthecad.com/generators/lyramaker-3d-city-map/",
+      "category": "maps-terrain",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no account, no export limit",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
+      "slug": "lyramaker-secret-qr-generator",
+      "name": "Secret QR Generator (LyraMaker)",
+      "url": "https://lyramaker.com/products/secret-qr/",
+      "page": "https://skipthecad.com/generators/lyramaker-secret-qr-generator/",
+      "category": "gifts",
+      "secondaryCategories": [
+        "codes",
+        "puzzles-games"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no account, runs in your browser",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
+      "slug": "lyramaker-shadow-cube-generator",
+      "name": "Shadow Cube Generator (LyraMaker)",
+      "url": "https://lyramaker.com/products/shadow-cube/",
+      "page": "https://skipthecad.com/generators/lyramaker-shadow-cube-generator/",
+      "category": "gifts",
+      "secondaryCategories": [
+        "image-relief",
+        "puzzles-games"
+      ],
+      "pricing": "free",
+      "priceNote": "Free in the browser, no account; optional Windows desktop version $5 on Cults3D",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
+      "slug": "lyramaker-tool-trace-gridfinity-insert",
+      "name": "Tool Trace Gridfinity Insert (LyraMaker)",
+      "url": "https://lyramaker.com/products/tool-trace/",
+      "page": "https://skipthecad.com/generators/lyramaker-tool-trace-gridfinity-insert/",
+      "category": "storage",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, no account, no trace limit",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
       "slug": "machineblocks",
       "name": "MachineBlocks",
       "url": "https://machineblocks.com/",
@@ -7839,6 +8332,27 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "made-by-monolith-lattice-vase-generator",
+      "name": "Lattice & Vase Generator (Made by Monolith)",
+      "url": "https://lattice.madebymonolith.com/",
+      "page": "https://skipthecad.com/generators/made-by-monolith-lattice-vase-generator/",
+      "category": "vases-lamps",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up; optional paid printing service",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
       "ownedBySite": false
     },
     {
@@ -8254,6 +8768,48 @@
       "ownedBySite": false
     },
     {
+      "slug": "makerlab-aluminum-extrusion-accessory-generator",
+      "name": "Ultimate Aluminum Extrusion Accessory Generator (MakerLab)",
+      "url": "https://makerworld.com/en/makerlab/community/profile-accessory",
+      "page": "https://skipthecad.com/generators/makerlab-aluminum-extrusion-accessory-generator/",
+      "category": "mechanical",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "Free tier with a MakerWorld login; Personal Unlimited $6.99 ($4.99 until Mar 10, 2027) and Commercial Use $49.99 in the MakerLab price list",
+      "platform": [
+        "makerworld"
+      ],
+      "outputs": [],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
+      "slug": "makerlab-baghaus",
+      "name": "Baghaus (MakerLab)",
+      "url": "https://makerworld.com/en/makerlab/community/baghaus",
+      "page": "https://skipthecad.com/generators/makerlab-baghaus/",
+      "category": "customizers",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Free tier with a MakerWorld login; Design Pack $19.90, Accessories Pack $9, watermark-free REPLIK preview $9, Commercial Use $199 in the MakerLab price list",
+      "platform": [
+        "makerworld"
+      ],
+      "outputs": [
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
       "slug": "makerlab-christmas-ornament-maker",
       "name": "Christmas Ornament Maker (MakerLab)",
       "url": "https://makerworld.com/en/makerlab/christmasOrnamentMaker",
@@ -8339,6 +8895,27 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-09-25",
+      "ownedBySite": false
+    },
+    {
+      "slug": "makerlab-doodle-run",
+      "name": "Doodle Run (MakerLab)",
+      "url": "https://makerworld.com/en/makerlab/community/doodlerun",
+      "page": "https://skipthecad.com/generators/makerlab-doodle-run/",
+      "category": "puzzles-games",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Free to use with a MakerWorld login; DoodleRun PRO $5.88 and Commercial Use $10 as one-time unlocks in the MakerLab price list",
+      "platform": [
+        "makerworld"
+      ],
+      "outputs": [],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
       "ownedBySite": false
     },
     {
@@ -8661,6 +9238,27 @@
       "ownedBySite": false
     },
     {
+      "slug": "makerlab-maze-foundry",
+      "name": "Maze Foundry (MakerLab)",
+      "url": "https://makerworld.com/en/makerlab/community/maze",
+      "page": "https://skipthecad.com/generators/makerlab-maze-foundry/",
+      "category": "puzzles-games",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Free to use with a MakerWorld login; Maze Foundry Pro $6.99 and Commercial Use $19.99 as one-time unlocks in the MakerLab price list",
+      "platform": [
+        "makerworld"
+      ],
+      "outputs": [],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
       "slug": "makerlab-mesh-graffiti",
       "name": "Mesh Graffiti (MakerLab)",
       "url": "https://makerworld.com/en/makerlab",
@@ -8842,6 +9440,52 @@
       "ownedBySite": false
     },
     {
+      "slug": "makerlab-ultimate-thermoform-maker",
+      "name": "Ultimate Thermoform Maker (MakerLab)",
+      "url": "https://makerworld.com/en/makerlab/community/ultimate-thermoform-maker",
+      "page": "https://skipthecad.com/generators/makerlab-ultimate-thermoform-maker/",
+      "category": "gifts",
+      "secondaryCategories": [
+        "boxes"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Free base with a MakerWorld login; All PRO features $14.99 ($9.99 until Dec 31, 2026), or single unlocks from $1.99 (caps, back side) to $3.99 (many names and Advent calendar); Commercial Use $49",
+      "platform": [
+        "makerworld"
+      ],
+      "outputs": [
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
+      "slug": "makerlab-y-zipper-generator",
+      "name": "Y-Zipper Generator (MakerLab)",
+      "url": "https://makerworld.com/en/makerlab/community/yzipper",
+      "page": "https://skipthecad.com/generators/makerlab-y-zipper-generator/",
+      "category": "mechanical",
+      "secondaryCategories": [
+        "puzzles-games"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Free for paths of up to two sections with a MakerWorld login; longer paths need the one-time Advanced Features unlock ($2.42 in the MakerLab price list)",
+      "platform": [
+        "makerworld"
+      ],
+      "outputs": [
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
       "slug": "makernest-generators",
       "name": "MakerNest Free Generators",
       "url": "https://makernest.co.uk/tools",
@@ -9000,6 +9644,34 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "mapsto3d",
+      "name": "MapsTo3D",
+      "url": "https://mapsto3d.com/",
+      "page": "https://skipthecad.com/generators/mapsto3d/",
+      "category": "maps-terrain",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no account, no watermark, no export limit",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF",
+        "GLB",
+        "OBJ",
+        "SVG",
+        "PNG"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
       "ownedBySite": false
     },
     {
@@ -10222,6 +10894,30 @@
       "ownedBySite": false
     },
     {
+      "slug": "money-cracker-parametric-money-gift",
+      "name": "Money Cracker (Parametric Money Gift)",
+      "url": "https://makerworld.com/en/models/3564145-money-cracker-parametric-money-gift",
+      "page": "https://skipthecad.com/generators/money-cracker-parametric-money-gift/",
+      "category": "gifts",
+      "secondaryCategories": [
+        "signs-text"
+      ],
+      "pricing": "free",
+      "priceNote": "Free on MakerWorld; customizing and downloading need a free Bambu Lab account",
+      "platform": [
+        "makerworld"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": true
+    },
+    {
       "slug": "moon2stl",
       "name": "Moon2STL",
       "url": "https://jthatch.com/Moon2STL/",
@@ -10339,14 +11035,14 @@
     {
       "slug": "multibuild-label-generator",
       "name": "MultiBuild Label Generator",
-      "url": "https://multibuild.io/tools/label-generator",
+      "url": "https://multibuild.io/tools/default/label",
       "page": "https://skipthecad.com/generators/multibuild-label-generator/",
       "category": "storage",
       "secondaryCategories": [
         "signs-text"
       ],
-      "pricing": "freemium",
-      "priceNote": "Free text labels after a free login; icons need a Multi Maker membership ($10 a month on Thangs, or $8.20 a month billed yearly)",
+      "pricing": "free",
+      "priceNote": "Free after signing in with a MultiBuild account; the December 2026 tools page marks no generator as Pro",
       "platform": [
         "web"
       ],
@@ -10354,7 +11050,7 @@
       "multicolor": false,
       "accountRequired": true,
       "openSource": false,
-      "verifiedOn": "2026-09-26",
+      "verifiedOn": "2026-12-15",
       "ownedBySite": false
     },
     {
@@ -10364,8 +11060,8 @@
       "page": "https://skipthecad.com/generators/multibuild-octagon-plate-generator/",
       "category": "storage",
       "secondaryCategories": [],
-      "pricing": "freemium",
-      "priceNote": "Free rectangular plates after login; Pro tools need a Multi Maker membership ($10/month on Thangs)",
+      "pricing": "free",
+      "priceNote": "Free after signing in with a MultiBuild account; the December 2026 tools page lists the Original Octagon Plate Generator as free, including custom shapes and stacks",
       "platform": [
         "web"
       ],
@@ -10375,7 +11071,29 @@
       "multicolor": false,
       "accountRequired": true,
       "openSource": false,
-      "verifiedOn": "2026-09-25",
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
+      "slug": "multiconnect-part-generator",
+      "name": "Multiconnect Part Generator (BlackjackDuck)",
+      "url": "https://makerworld.com/en/models/582260-multiconnect-part-generator-master-collection",
+      "page": "https://skipthecad.com/generators/multiconnect-part-generator/",
+      "category": "storage",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free; MakerWorld login needed",
+      "platform": [
+        "makerworld"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": true,
+      "verifiedOn": "2026-12-15",
       "ownedBySite": false
     },
     {
@@ -10640,6 +11358,33 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-09-25",
+      "ownedBySite": false
+    },
+    {
+      "slug": "neuronform",
+      "name": "NeuronForm",
+      "url": "https://neuronform.com/en",
+      "page": "https://skipthecad.com/generators/neuronform/",
+      "category": "maps-terrain",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Free to design; free account: 1 watermarked single-tile export a day for private use; paid exports from EUR 9.99 per tile (EUR 8.99 until 1 Jan 2027), 5 tiles EUR 29.99; Studio plan EUR 99.99/month",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF",
+        "OBJ",
+        "GLB",
+        "STEP"
+      ],
+      "multicolor": true,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
       "ownedBySite": false
     },
     {
@@ -11046,6 +11791,28 @@
       "ownedBySite": false
     },
     {
+      "slug": "openlamp",
+      "name": "øpenlåmp (openlamp)",
+      "url": "https://jahoefne.github.io/openlamp/",
+      "page": "https://skipthecad.com/generators/openlamp/",
+      "category": "vases-lamps",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, open source (MIT), no sign-up",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": true,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
       "slug": "openscad-playground",
       "name": "OpenSCAD Playground",
       "url": "https://ochafik.com/openscad2",
@@ -11206,6 +11973,29 @@
       "accountRequired": false,
       "openSource": true,
       "verifiedOn": "2026-09-28",
+      "ownedBySite": false
+    },
+    {
+      "slug": "outline-app",
+      "name": "Outline App (georgs.lv)",
+      "url": "https://outline.georgs.lv/",
+      "page": "https://skipthecad.com/generators/outline-app/",
+      "category": "storage",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, no account, open source; optional Ko-fi tips",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "STEP",
+        "SVG"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": true,
+      "verifiedOn": "2026-12-15",
       "ownedBySite": false
     },
     {
@@ -11907,6 +12697,28 @@
       "ownedBySite": false
     },
     {
+      "slug": "parametric-wall-shelf-keyhole-mount",
+      "name": "Parametric Wall Shelf with Hidden Keyhole Mount (Paul Biod)",
+      "url": "https://makerworld.com/en/models/2762029-parametric-wall-shelf-with-hidden-keyhole-mount",
+      "page": "https://skipthecad.com/generators/parametric-wall-shelf-keyhole-mount/",
+      "category": "storage",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free for personal use with a MakerWorld login; commercial license through the designer's MakerWorld membership (price not shown on the model page)",
+      "platform": [
+        "makerworld"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
       "slug": "parametric-woven-pot",
       "name": "Parametric Woven Pot",
       "url": "https://makerworld.com/en/models/2738051-parametric-woven-pot",
@@ -12156,6 +12968,30 @@
       "ownedBySite": false
     },
     {
+      "slug": "personalized-initial-name-sign-kasperzi",
+      "name": "Personalized Initial & Name Sign (Kasperzi)",
+      "url": "https://makerworld.com/en/models/2845165-personalized-initial-name-sign-customizable",
+      "page": "https://skipthecad.com/generators/personalized-initial-name-sign-kasperzi/",
+      "category": "signs-text",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Model page customizer free with a MakerWorld login. MakerLab version: PRO features $14.99 ($12.99 until Dec 31, 2026); Commercial Use $59.",
+      "platform": [
+        "makerworld"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
       "slug": "personalized-name-bookmark",
       "name": "Ultimate Personalized Name Bookmark",
       "url": "https://makerworld.com/en/models/2772230-ultimate-personalized-name-bookmark-customizable",
@@ -12374,6 +13210,30 @@
       "ownedBySite": false
     },
     {
+      "slug": "pistograph",
+      "name": "pistograph",
+      "url": "https://pistograph.com/",
+      "page": "https://skipthecad.com/generators/pistograph/",
+      "category": "image-relief",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "free",
+      "priceNote": "Free; an optional account saves projects",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "3MF",
+        "STL"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
       "slug": "pixelsculpt",
       "name": "PixelSculpt",
       "url": "https://fr33n0w.github.io/PixelSculpt/",
@@ -12453,7 +13313,7 @@
     {
       "slug": "plakhaus",
       "name": "PlakHäus",
-      "url": "https://plakhaus.com/",
+      "url": "https://gen-form.com/",
       "page": "https://skipthecad.com/generators/plakhaus/",
       "category": "image-relief",
       "secondaryCategories": [],
@@ -12473,7 +13333,7 @@
       "multicolor": false,
       "accountRequired": true,
       "openSource": false,
-      "verifiedOn": "2026-09-25",
+      "verifiedOn": "2026-12-15",
       "ownedBySite": false
     },
     {
@@ -12830,6 +13690,31 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "printkit",
+      "name": "PrintKit",
+      "url": "https://printkit.tamat.dev/",
+      "page": "https://skipthecad.com/generators/printkit/",
+      "category": "storage",
+      "secondaryCategories": [
+        "keychains",
+        "mechanical"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no account, runs in your browser; optional crypto donations",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": true,
+      "verifiedOn": "2026-12-15",
       "ownedBySite": false
     },
     {
@@ -13378,6 +14263,29 @@
       "ownedBySite": false
     },
     {
+      "slug": "printpal-name-plate-generator",
+      "name": "printpal 3D Name Plate Generator",
+      "url": "https://printpal.io/tools/name-plate-generator",
+      "page": "https://skipthecad.com/generators/printpal-name-plate-generator/",
+      "category": "signs-text",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "free",
+      "priceNote": "Free with no account, no credits and no watermark",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
       "slug": "printpal-name-sign-generator",
       "name": "printpal 3D Name Sign Generator",
       "url": "https://printpal.io/tools/name-sign-generator",
@@ -13590,6 +14498,33 @@
       "ownedBySite": false
     },
     {
+      "slug": "qr3d-craft",
+      "name": "QR3D Craft",
+      "url": "https://qr3dcraft.com/en.html",
+      "page": "https://skipthecad.com/generators/qr3d-craft/",
+      "category": "codes",
+      "secondaryCategories": [
+        "signs-text",
+        "keychains"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up, ad-supported",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "3MF",
+        "STL",
+        "PNG",
+        "SVG"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
       "slug": "qrcode2stl",
       "name": "QRCode2STL",
       "url": "https://qrcode2stl.printer.tools/",
@@ -13792,6 +14727,29 @@
       "accountRequired": false,
       "openSource": true,
       "verifiedOn": "2026-10-13",
+      "ownedBySite": false
+    },
+    {
+      "slug": "relief-stl-maker",
+      "name": "Relief STL Maker",
+      "url": "https://ranatahirbilal.github.io/image-to-stl/",
+      "page": "https://skipthecad.com/generators/relief-stl-maker/",
+      "category": "image-relief",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no account, runs in your browser",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
       "ownedBySite": false
     },
     {
@@ -14173,6 +15131,28 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-09-25",
+      "ownedBySite": false
+    },
+    {
+      "slug": "skadis-universal-tool-holder-generator",
+      "name": "Skadis Universal Tool Holder Generator",
+      "url": "https://makerworld.com/en/models/2416268-skadis-universal-tool-holder-generator",
+      "page": "https://skipthecad.com/generators/skadis-universal-tool-holder-generator/",
+      "category": "storage",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free; MakerWorld login needed",
+      "platform": [
+        "makerworld"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
       "ownedBySite": false
     },
     {
@@ -15035,6 +16015,32 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-09-25",
+      "ownedBySite": false
+    },
+    {
+      "slug": "stlgen-app",
+      "name": "stlgen.app",
+      "url": "https://stlgen.app/",
+      "page": "https://skipthecad.com/generators/stlgen-app/",
+      "category": "customizers",
+      "secondaryCategories": [
+        "boxes",
+        "keychains",
+        "puzzles-games"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no account, no ads; optional Buy Me a Coffee tips",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-15",
       "ownedBySite": false
     },
     {
@@ -16227,6 +17233,29 @@
       "ownedBySite": false
     },
     {
+      "slug": "tracefinity",
+      "name": "Tracefinity",
+      "url": "https://tracefinity.net/",
+      "page": "https://skipthecad.com/generators/tracefinity/",
+      "category": "storage",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "Free plan: 10 traces + 1 a month, 3 tools, 2 bins; Pro EUR 4.99/month, Workshop EUR 9.99/month; free to self-host",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF",
+        "SVG"
+      ],
+      "multicolor": true,
+      "accountRequired": true,
+      "openSource": true,
+      "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
       "slug": "tracemate",
       "name": "Tracemate",
       "url": "https://tracematehq.com/",
@@ -16792,6 +17821,27 @@
       "accountRequired": false,
       "openSource": true,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "vase-gen-vase-mode-generator",
+      "name": "Vase-Mode Generator (vase-gen)",
+      "url": "https://wei-liangchew.github.io/vase-gen-43Dprinting/",
+      "page": "https://skipthecad.com/generators/vase-gen-vase-mode-generator/",
+      "category": "vases-lamps",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, open source (MIT), no sign-up",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": true,
+      "verifiedOn": "2026-12-15",
       "ownedBySite": false
     },
     {
