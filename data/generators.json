@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-12-15",
-  "count": 802,
+  "dateModified": "2026-12-16",
+  "count": 805,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -340,6 +340,27 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-10-13",
+      "ownedBySite": false
+    },
+    {
+      "slug": "3d-print-dock-lithophane-maker",
+      "name": "3D Print Dock Lithophane Maker",
+      "url": "https://3dprintdock.com/lithophane-maker",
+      "page": "https://skipthecad.com/generators/3d-print-dock-lithophane-maker/",
+      "category": "lithophanes",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, no account, no watermark and no daily limit. The optional Pro plan ($9.99 a month, or $6.99 for 10 exports) is only for branded PDF quotes.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-16",
       "ownedBySite": false
     },
     {
@@ -6515,7 +6536,7 @@
       "category": "ai-3d",
       "secondaryCategories": [],
       "pricing": "paid",
-      "priceNote": "No free credits. Maker is $9.99 once for 1,000 credits (Standard 10 and Pro 100 credits per model, no Ultra); Creator $39.99 a month and Power $89.99 a month add Ultra (350 credits per model).",
+      "priceNote": "No free generation. One-time packs: $6.99 for 200 credits, $9.99 for 600, $24.99 for 1,800 (image Standard 20, Pro 100, Ultra 350 credits per model). Pro $19.99 a month and Studio $49.99 a month, less when billed yearly.",
       "platform": [
         "web"
       ],
@@ -6528,7 +6549,7 @@
       "multicolor": false,
       "accountRequired": true,
       "openSource": false,
-      "verifiedOn": "2026-11-16",
+      "verifiedOn": "2026-12-16",
       "ownedBySite": false
     },
     {
@@ -12876,6 +12897,30 @@
       "ownedBySite": false
     },
     {
+      "slug": "peg-row",
+      "name": "Peg Row",
+      "url": "https://pegrow.beacon.host/print.html",
+      "page": "https://skipthecad.com/generators/peg-row/",
+      "category": "storage",
+      "secondaryCategories": [
+        "keychains"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Free online for one rail with up to three hooks, no login. Offline kit $1.79 once for up to 24 hooks over several stands.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "3MF",
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-16",
+      "ownedBySite": false
+    },
+    {
       "slug": "pencil-slide-on-name",
       "name": "Customizable Parametric Pencil Slide-On Name",
       "url": "https://makerworld.com/en/models/2374615-customizable-parametric-pencil-slide-on-name",
@@ -16718,6 +16763,29 @@
       "accountRequired": false,
       "openSource": true,
       "verifiedOn": "2026-09-25",
+      "ownedBySite": false
+    },
+    {
+      "slug": "terrain3dprint",
+      "name": "Terrain3DPrint",
+      "url": "https://terrain3dprint.com/",
+      "page": "https://skipthecad.com/generators/terrain3dprint/",
+      "category": "maps-terrain",
+      "secondaryCategories": [],
+      "pricing": "paid",
+      "priceNote": "Free 3D preview; files cost $14.99, 9.99 EUR or 9.99 CHF per model (from the site's pricing feed). Summit marker 5 extra; 20% off items in a collection.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF",
+        "OBJ"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-16",
       "ownedBySite": false
     },
     {
