@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-12-16",
-  "count": 805,
+  "dateModified": "2026-12-18",
+  "count": 812,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -865,7 +865,7 @@
       "multicolor": false,
       "accountRequired": false,
       "openSource": false,
-      "verifiedOn": "2026-12-15",
+      "verifiedOn": "2026-12-17",
       "ownedBySite": false
     },
     {
@@ -1563,7 +1563,7 @@
       "multicolor": false,
       "accountRequired": false,
       "openSource": false,
-      "verifiedOn": "2026-12-15",
+      "verifiedOn": "2026-12-17",
       "ownedBySite": false
     },
     {
@@ -2095,6 +2095,29 @@
       "ownedBySite": false
     },
     {
+      "slug": "carverelief-lithophane-maker",
+      "name": "CarveRelief Lithophane Maker",
+      "url": "https://carverelief.com/tools/lithophane-maker",
+      "page": "https://skipthecad.com/generators/carverelief-lithophane-maker/",
+      "category": "lithophanes",
+      "secondaryCategories": [
+        "vases-lamps"
+      ],
+      "pricing": "free",
+      "priceNote": "The lithophane maker is free and uses no credits. Google sign-in required. The separate AI relief tools are paid.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-17",
+      "ownedBySite": false
+    },
+    {
       "slug": "chainmail-customizable-tool",
       "name": "Chainmail - Customizable Tool",
       "url": "https://makerworld.com/en/models/1303278-chainmail-customizable-tool",
@@ -2495,6 +2518,31 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "cookie-cutter-architect",
+      "name": "Cookie Cutter Architect",
+      "url": "https://cookiecutterarchitect.com/en/",
+      "page": "https://skipthecad.com/generators/cookie-cutter-architect/",
+      "category": "cookie-cutters",
+      "secondaryCategories": [],
+      "pricing": "paid",
+      "priceNote": "Free to try without an account; exporting needs a subscription of $9.99 a month or $110 a year.",
+      "platform": [
+        "web",
+        "windows"
+      ],
+      "outputs": [
+        "STL",
+        "3MF",
+        "OBJ",
+        "SVG"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-17",
       "ownedBySite": false
     },
     {
@@ -6536,7 +6584,7 @@
       "category": "ai-3d",
       "secondaryCategories": [],
       "pricing": "paid",
-      "priceNote": "No free generation. One-time packs: $6.99 for 200 credits, $9.99 for 600, $24.99 for 1,800 (image Standard 20, Pro 100, Ultra 350 credits per model). Pro $19.99 a month and Studio $49.99 a month, less when billed yearly.",
+      "priceNote": "Free Fast512 previews without signing up; STL and HD exports need a one-time pack: $6.99 for 200 credits, $9.99 for 600, $24.99 for 1,800 (image Standard 20, Pro 100, Ultra 350 credits per model). Pro $19.99 a month and Studio $49.99 a month, less when billed yearly.",
       "platform": [
         "web"
       ],
@@ -6549,7 +6597,7 @@
       "multicolor": false,
       "accountRequired": true,
       "openSource": false,
-      "verifiedOn": "2026-12-16",
+      "verifiedOn": "2026-12-17",
       "ownedBySite": false
     },
     {
@@ -11473,7 +11521,31 @@
       "multicolor": true,
       "accountRequired": false,
       "openSource": false,
-      "verifiedOn": "2026-12-03",
+      "verifiedOn": "2026-12-17",
+      "ownedBySite": false
+    },
+    {
+      "slug": "northgable-stl-maker",
+      "name": "STL Maker: Parts & Lithophane",
+      "url": "https://play.google.com/store/apps/details?id=com.northgable.stlmaker",
+      "page": "https://skipthecad.com/generators/northgable-stl-maker/",
+      "category": "lithophanes",
+      "secondaryCategories": [
+        "mechanical"
+      ],
+      "pricing": "paid",
+      "priceNote": "One payment of $6.99 on Google Play (EUR 7.99 in the euro zone; free during a launch offer until 23:59 GMT on 18 Dec 2026). No subscription, ads or account.",
+      "platform": [
+        "android"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-17",
       "ownedBySite": false
     },
     {
@@ -14970,6 +15042,33 @@
       "ownedBySite": false
     },
     {
+      "slug": "sculta-text-to-stl",
+      "name": "Sculta Text to STL",
+      "url": "https://sculta.org/text-to-stl/",
+      "page": "https://skipthecad.com/generators/sculta-text-to-stl/",
+      "category": "ai-3d",
+      "secondaryCategories": [
+        "mechanical"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Two free AI runs without login; exports and slider edits are always free. Credit packs from $4.99 (40 credits), one-time.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF",
+        "STEP",
+        "GLB",
+        "OBJ"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-17",
+      "ownedBySite": false
+    },
+    {
       "slug": "shadecaster",
       "name": "Shadecaster",
       "url": "https://seriouslysean.github.io/shadecaster/",
@@ -15035,6 +15134,28 @@
       "accountRequired": false,
       "openSource": true,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "shapedial",
+      "name": "ShapeDial",
+      "url": "https://shapedial.com/",
+      "page": "https://skipthecad.com/generators/shapedial/",
+      "category": "storage",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Manual editing and downloads are free with no account. One free AI generation per browser while funds last.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "GLB"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-17",
       "ownedBySite": false
     },
     {
@@ -16416,6 +16537,27 @@
       "ownedBySite": false
     },
     {
+      "slug": "stringartlab-3d-frame-generator",
+      "name": "StringArtLab 3D Frame STL Generator",
+      "url": "https://stringartlab.com/3d-frame-generator",
+      "page": "https://skipthecad.com/generators/stringartlab-3d-frame-generator/",
+      "category": "gifts",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "The 180 mm trial frame and bridge mode are free with no login. Custom 200-600 mm frames: 3-Project Gift Pack $9.99 or Maker Pro $29, one-time. Commercial license $49 one-time.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-18",
+      "ownedBySite": false
+    },
+    {
       "slug": "svg-2-stl",
       "name": "SVG 2 STL",
       "url": "https://svg2stl.com/",
@@ -17074,6 +17216,30 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-10-13",
+      "ownedBySite": false
+    },
+    {
+      "slug": "tinkerduck",
+      "name": "Tinkerduck Fidget Clicker Maker",
+      "url": "https://tinkerduck.com/",
+      "page": "https://skipthecad.com/generators/tinkerduck/",
+      "category": "ai-3d",
+      "secondaryCategories": [
+        "puzzles-games"
+      ],
+      "pricing": "paid",
+      "priceNote": "Credit packs from $5 (launch price), no subscription. A clicker usually takes $2 to $5 of credits; trial credits only cover chat and concept images.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "3MF",
+        "STL"
+      ],
+      "multicolor": true,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-17",
       "ownedBySite": false
     },
     {
