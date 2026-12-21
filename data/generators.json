@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-12-18",
-  "count": 812,
+  "dateModified": "2026-12-21",
+  "count": 828,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -941,6 +941,28 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-10-19",
+      "ownedBySite": false
+    },
+    {
+      "slug": "aistlgenerator-app",
+      "name": "AI STL Generator (aistlgenerator.app)",
+      "url": "https://aistlgenerator.app/",
+      "page": "https://skipthecad.com/generators/aistlgenerator-app/",
+      "category": "ai-3d",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "First Standard STL free with Google sign-in. Starter Pack $9.99 once (300 credits, personal use, never expires); Maker $14.99/month (600 credits) and Studio $29.99/month (1,200) add commercial print rights, or $149.99 and $299.99 a year. Standard costs 10 credits, Pro Multi-View 30.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-21",
       "ownedBySite": false
     },
     {
@@ -4871,6 +4893,28 @@
       "ownedBySite": false
     },
     {
+      "slug": "float3d",
+      "name": "Float3D",
+      "url": "https://float3d.com/image-to-stl",
+      "page": "https://skipthecad.com/generators/float3d/",
+      "category": "ai-3d",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "10 free credits on Google sign-in, enough for one TRELLIS.2 Draft model. Packs, one-time and never expiring: 300 credits for $9.90 or 1,000 for $29.90. Plans: Pro $19.90, Max $39.90, Ultra $99.90 a month. TRELLIS.2 Draft costs 10 credits; Tripo, Hunyuan3D and Rodin 100 to 140.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "GLB"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-21",
+      "ownedBySite": false
+    },
+    {
       "slug": "floorplan23d",
       "name": "FloorPlan23D",
       "url": "https://floorplan23d.xyz/",
@@ -5005,6 +5049,30 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "forma3d",
+      "name": "Forma3D Image to STL",
+      "url": "https://phototo3dmodels.com/image-to-stl",
+      "page": "https://skipthecad.com/generators/forma3d/",
+      "category": "ai-3d",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "3 guest credits for one free Fast model (GLB download without sign-up); 3 more credits on sign-in, which STL, 3MF and OBJ need. Packs, never expiring: $4.99 (30 credits), $9.99 (100), $29.90 (360). Plans: $9.90, $19.90 or $39.90 a month. Fast costs 3 credits, AI Print 17, AI HD 30.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF",
+        "OBJ",
+        "GLB"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-21",
       "ownedBySite": false
     },
     {
@@ -6125,6 +6193,27 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-12-11",
+      "ownedBySite": false
+    },
+    {
+      "slug": "helocator-png-to-stl",
+      "name": "Helocator PNG to STL",
+      "url": "https://helocator.com/png-to-stl",
+      "page": "https://skipthecad.com/generators/helocator-png-to-stl/",
+      "category": "image-relief",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up; the page has Amazon affiliate links.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-21",
       "ownedBySite": false
     },
     {
@@ -9950,6 +10039,100 @@
       "ownedBySite": false
     },
     {
+      "slug": "meshclay",
+      "name": "MeshClay",
+      "url": "https://meshclay.app/",
+      "page": "https://skipthecad.com/generators/meshclay/",
+      "category": "ai-3d",
+      "secondaryCategories": [],
+      "pricing": "paid",
+      "priceNote": "2 free previews after email verification, without downloads. Downloads need credits: trial pack $2.99 (5 credits, once per account), packs $6.99 (12) and $17.99 (35), or Starter $9.90/month (20) and Pro $19.90/month (50). Rapid uses 1 credit, Pro HD 2, PBR adds 1.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "OBJ",
+        "GLB"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-21",
+      "ownedBySite": false
+    },
+    {
+      "slug": "meshclay-lithophane-maker",
+      "name": "MeshClay Lithophane Maker",
+      "url": "https://meshclay.app/lithophane-maker",
+      "page": "https://skipthecad.com/generators/meshclay-lithophane-maker/",
+      "category": "lithophanes",
+      "secondaryCategories": [
+        "vases-lamps"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-21",
+      "ownedBySite": false
+    },
+    {
+      "slug": "meshclay-svg-to-stl",
+      "name": "MeshClay SVG to STL",
+      "url": "https://meshclay.app/svg-to-stl",
+      "page": "https://skipthecad.com/generators/meshclay-svg-to-stl/",
+      "category": "image-relief",
+      "secondaryCategories": [
+        "signs-text"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-21",
+      "ownedBySite": false
+    },
+    {
+      "slug": "meshclay-text-to-stl",
+      "name": "MeshClay Text to STL",
+      "url": "https://meshclay.app/text-to-stl",
+      "page": "https://skipthecad.com/generators/meshclay-text-to-stl/",
+      "category": "signs-text",
+      "secondaryCategories": [
+        "keychains"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-21",
+      "ownedBySite": false
+    },
+    {
       "slug": "meshcolor",
       "name": "MeshColor",
       "url": "https://meshcolor.com/",
@@ -10352,6 +10535,30 @@
       "ownedBySite": false
     },
     {
+      "slug": "miniforge-name-plate-studio",
+      "name": "MiniForge Name Plate Studio",
+      "url": "https://tools.miniforge.io/name-plate-studio",
+      "page": "https://skipthecad.com/generators/miniforge-name-plate-studio/",
+      "category": "signs-text",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Free for personal use with a MiniForge account and branding, up to 5 designs a day shared across MiniForge tools; a small fit-test STL is free. DIAMOND on Patreon ($15 a month advertised) removes branding, lifts the limit and allows commercial use.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-21",
+      "ownedBySite": false
+    },
+    {
       "slug": "miniforge-qr-code-generator",
       "name": "MiniForge 3D QR Code Generator",
       "url": "https://tools.miniforge.io/qr-code",
@@ -10489,6 +10696,27 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-10-24",
+      "ownedBySite": false
+    },
+    {
+      "slug": "modelador3d-fdm-fit-calibrator",
+      "name": "Modelador 3D FDM Fit Calibrator",
+      "url": "https://modelador3d.com.br/personalizador/calibrador-fdm",
+      "page": "https://skipthecad.com/generators/modelador3d-fdm-fit-calibrator/",
+      "category": "mechanical",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free for personal use after a free sign-up with name and email; an optional Pix donation is suggested. A commercial license costs R$ 50 to R$ 300 per project.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-21",
       "ownedBySite": false
     },
     {
@@ -11498,6 +11726,29 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "nomipop",
+      "name": "NomiPop",
+      "url": "https://nomipop.sentric.it/en/",
+      "page": "https://skipthecad.com/generators/nomipop/",
+      "category": "keychains",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Single keyrings are free with no account. NomiPop Pro, a one-time €12 offline desktop editor (in Italian), exports up to 100 names at once as ready-to-print plates.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-21",
       "ownedBySite": false
     },
     {
@@ -13225,6 +13476,56 @@
       "ownedBySite": false
     },
     {
+      "slug": "phototo3d",
+      "name": "PhotoTo3D",
+      "url": "https://phototo3d.dev/",
+      "page": "https://skipthecad.com/generators/phototo3d/",
+      "category": "ai-3d",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "Demo models are free to explore and export. 2 free generations from your own photos after a Google sign-in; Pro $19/month (100 generations), Studio $49/month (1,000). Exports never use credits.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF",
+        "GLB",
+        "PNG"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-21",
+      "ownedBySite": false
+    },
+    {
+      "slug": "phototo3dmodel-io",
+      "name": "PhotoTo3DModel.io",
+      "url": "https://phototo3dmodel.io/photo-to-stl",
+      "page": "https://skipthecad.com/generators/phototo3dmodel-io/",
+      "category": "ai-3d",
+      "secondaryCategories": [],
+      "pricing": "paid",
+      "priceNote": "One free view-only preview after sign-in. Packs, one-time and never expiring: $9.99 (80 credits, 3 Print Mesh models), $19.99 (200) and $49.99 (600). Monthly plans from $29.99. A Print Mesh costs 25 credits, 4K PBR 40 and 8K PBR 90.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF",
+        "OBJ",
+        "GLB",
+        "FBX",
+        "USDZ"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-21",
+      "ownedBySite": false
+    },
+    {
       "slug": "phototostl",
       "name": "PhotoToSTL",
       "url": "https://phototostl.com/",
@@ -13498,6 +13799,27 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "platebid-helix-vase",
+      "name": "PlateBid Helix Vase Generator",
+      "url": "https://platebid.pliantavocet512.chatgpt.site/vase",
+      "page": "https://skipthecad.com/generators/platebid-helix-vase/",
+      "category": "vases-lamps",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, no account.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-21",
       "ownedBySite": false
     },
     {
@@ -16471,6 +16793,54 @@
       "ownedBySite": false
     },
     {
+      "slug": "stltomold",
+      "name": "STLtoMold",
+      "url": "https://stltomold.com/silicone-mold-generator",
+      "page": "https://skipthecad.com/generators/stltomold/",
+      "category": "mechanical",
+      "secondaryCategories": [
+        "customizers"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Previews and three starter molds (Bubble Cube, soap bar and Hex Planter) are free with no sign-up. Molds of your own models need credits, bought once: Single Mold Pass $6.99 (1 credit), Maker 10-Pack $24.99 or Studio Commercial Pack $59 (40 credits, adds selling rights). Credits never expire.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-21",
+      "ownedBySite": false
+    },
+    {
+      "slug": "stltomold-planter-mold-maker",
+      "name": "STLtoMold Planter Mold Maker",
+      "url": "https://stltomold.com/planter-mold-maker",
+      "page": "https://skipthecad.com/generators/stltomold-planter-mold-maker/",
+      "category": "vases-lamps",
+      "secondaryCategories": [
+        "mechanical"
+      ],
+      "pricing": "freemium",
+      "priceNote": "The Hex Succulent Pot preset downloads free with no sign-up. Other shapes and sizes need a credit, bought once: $6.99 for one, $24.99 for 10 or $59 for 40 with selling rights. Credits never expire.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-21",
+      "ownedBySite": false
+    },
+    {
       "slug": "stone-panel-2",
       "name": "STONE PANEL 2.0 (AV_Creator)",
       "url": "https://cults3d.com/en/3d-model/various/stone-panel-2-0-custom-stone-relief-stl-generator",
@@ -17740,7 +18110,7 @@
     },
     {
       "slug": "tucked",
-      "name": "Tucked: Gridfinity Tray Maker",
+      "name": "Tucked: Custom Tray Maker",
       "url": "https://tucked.me/",
       "page": "https://skipthecad.com/generators/tucked/",
       "category": "storage",
@@ -17756,7 +18126,7 @@
       "multicolor": false,
       "accountRequired": false,
       "openSource": false,
-      "verifiedOn": "2026-10-21",
+      "verifiedOn": "2026-12-21",
       "ownedBySite": false
     },
     {
