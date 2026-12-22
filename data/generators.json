@@ -7,7 +7,7 @@
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
   "dateModified": "2026-12-21",
-  "count": 828,
+  "count": 830,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -2126,7 +2126,7 @@
         "vases-lamps"
       ],
       "pricing": "free",
-      "priceNote": "The lithophane maker is free and uses no credits. Google sign-in required. The separate AI relief tools are paid.",
+      "priceNote": "The lithophane maker is free with no sign-up and uses no credits. The separate AI relief tools need a Google sign-in and paid credits.",
       "platform": [
         "web"
       ],
@@ -2134,9 +2134,9 @@
         "STL"
       ],
       "multicolor": false,
-      "accountRequired": true,
+      "accountRequired": false,
       "openSource": false,
-      "verifiedOn": "2026-12-17",
+      "verifiedOn": "2026-12-21",
       "ownedBySite": false
     },
     {
@@ -14960,7 +14960,7 @@
       "multicolor": true,
       "accountRequired": false,
       "openSource": false,
-      "verifiedOn": "2026-12-15",
+      "verifiedOn": "2026-12-21",
       "ownedBySite": false
     },
     {
@@ -16827,6 +16827,54 @@
       ],
       "pricing": "freemium",
       "priceNote": "The Hex Succulent Pot preset downloads free with no sign-up. Other shapes and sizes need a credit, bought once: $6.99 for one, $24.99 for 10 or $59 for 40 with selling rights. Credits never expire.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-21",
+      "ownedBySite": false
+    },
+    {
+      "slug": "stltomold-stamp-maker",
+      "name": "STLtoMold Stamp Maker",
+      "url": "https://stltomold.com/stamp-maker",
+      "page": "https://skipthecad.com/generators/stltomold-stamp-maker/",
+      "category": "signs-text",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "freemium",
+      "priceNote": "The free sample downloads with no sign-up. Your own designs need credits, bought once: Single Mold Pass $6.99 (1 credit), Maker 10-Pack $24.99 or Studio Commercial Pack $59 (40 credits, adds selling rights). Credits never expire, and they are shared with the other STLtoMold generators.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-21",
+      "ownedBySite": false
+    },
+    {
+      "slug": "stltomold-texture-roller",
+      "name": "STLtoMold Texture Roller Generator",
+      "url": "https://stltomold.com/texture-roller-generator",
+      "page": "https://skipthecad.com/generators/stltomold-texture-roller/",
+      "category": "mechanical",
+      "secondaryCategories": [
+        "customizers"
+      ],
+      "pricing": "freemium",
+      "priceNote": "The free sample downloads with no sign-up. Your own designs need credits, bought once: Single Mold Pass $6.99 (1 credit), Maker 10-Pack $24.99 or Studio Commercial Pack $59 (40 credits, adds selling rights). Credits never expire, and they are shared with the other STLtoMold generators.",
       "platform": [
         "web"
       ],
