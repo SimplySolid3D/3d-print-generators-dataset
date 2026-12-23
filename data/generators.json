@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-12-21",
-  "count": 830,
+  "dateModified": "2026-12-23",
+  "count": 837,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -1953,6 +1953,29 @@
       "accountRequired": true,
       "openSource": true,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "cadflow-gridfinity-generator",
+      "name": "CadFlow Gridfinity Generator",
+      "url": "https://www.cadflow.app/tools/gridfinity-generator/",
+      "page": "https://skipthecad.com/generators/cadflow-gridfinity-generator/",
+      "category": "storage",
+      "secondaryCategories": [
+        "boxes"
+      ],
+      "pricing": "free",
+      "priceNote": "The generator is free, no sign-up.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-22",
       "ownedBySite": false
     },
     {
@@ -4323,6 +4346,28 @@
       "ownedBySite": false
     },
     {
+      "slug": "easy-gridfinity-generator",
+      "name": "Easy Gridfinity Generator",
+      "url": "https://easygridfinitygenerator.com/",
+      "page": "https://skipthecad.com/generators/easy-gridfinity-generator/",
+      "category": "storage",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "The first bin from your own photo is free, no account. Unlimited bins for personal use cost $15 once. The seller pass, for selling prints, is $119 a year and does not renew by itself.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-22",
+      "ownedBySite": false
+    },
+    {
       "slug": "easy-peasy-drawer-dividers",
       "name": "Easy-Peasy Customizable Drawer Dividers v2",
       "url": "https://makerworld.com/en/models/1319616-easy-peasy-customizable-drawer-dividers-v2",
@@ -5231,6 +5276,27 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "gasketdxf-bolt-circle-test-print",
+      "name": "GasketDXF Bolt Circle Test Print",
+      "url": "https://gasketdxf.pages.dev/bolt-circle-test-print/",
+      "page": "https://skipthecad.com/generators/gasketdxf-bolt-circle-test-print/",
+      "category": "mechanical",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "The STL gauge is free, no sign-up. The separate 2D gasket editor charges $12 for 30 days of DXF, SVG and PDF exports.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-23",
       "ownedBySite": false
     },
     {
@@ -6640,6 +6706,31 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-10-06",
+      "ownedBySite": false
+    },
+    {
+      "slug": "image-to-3d-model-com",
+      "name": "Image to 3D Model",
+      "url": "https://image-to-3d-model.com/",
+      "page": "https://skipthecad.com/generators/image-to-3d-model-com/",
+      "category": "ai-3d",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "9 free credits on sign-up, no card needed. Then one-time packs: 100 credits $4.99, 700 credits $29.99 or 2,500 credits $99.99. A standard model costs 3 credits, HD 5. Credits never expire.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "OBJ",
+        "GLB",
+        "FBX",
+        "USDZ"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-22",
       "ownedBySite": false
     },
     {
@@ -16889,6 +16980,30 @@
       "ownedBySite": false
     },
     {
+      "slug": "stlutils-lithophane-maker",
+      "name": "STLUtils Lithophane Maker",
+      "url": "https://stlutils.com/",
+      "page": "https://skipthecad.com/generators/stlutils-lithophane-maker/",
+      "category": "lithophanes",
+      "secondaryCategories": [
+        "vases-lamps"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "PNG"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-22",
+      "ownedBySite": false
+    },
+    {
       "slug": "stone-panel-2",
       "name": "STONE PANEL 2.0 (AV_Creator)",
       "url": "https://cults3d.com/en/3d-model/various/stone-panel-2-0-custom-stone-relief-stl-generator",
@@ -19202,6 +19317,55 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-10-06",
+      "ownedBySite": false
+    },
+    {
+      "slug": "wimble-clicker-creator",
+      "name": "Clicker Creator",
+      "url": "https://wimble.works/clicker-creator/",
+      "page": "https://skipthecad.com/generators/wimble-clicker-creator/",
+      "category": "customizers",
+      "secondaryCategories": [
+        "puzzles-games",
+        "keychains"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up. You can support the maker on Ko-fi. Switches are not included.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-22",
+      "ownedBySite": false
+    },
+    {
+      "slug": "wimble-keycap-workshop",
+      "name": "Keycap Workshop",
+      "url": "https://wimble.works/keycap-workshop/",
+      "page": "https://skipthecad.com/generators/wimble-keycap-workshop/",
+      "category": "customizers",
+      "secondaryCategories": [
+        "mechanical"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up. You can support the maker on Ko-fi.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-22",
       "ownedBySite": false
     },
     {
