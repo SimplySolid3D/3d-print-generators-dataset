@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-12-23",
-  "count": 837,
+  "dateModified": "2026-12-24",
+  "count": 848,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -5632,6 +5632,32 @@
       "ownedBySite": false
     },
     {
+      "slug": "gigaprint",
+      "name": "GigaPrint",
+      "url": "https://gigaprint.app/",
+      "page": "https://skipthecad.com/generators/gigaprint/",
+      "category": "customizers",
+      "secondaryCategories": [
+        "storage",
+        "mechanical",
+        "vases-lamps"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Free plan with limits per tool and two full exports. Pro was $9.99 a month or $39 a year on 24 Dec 2026, during a holiday sale; the home page gives $19.99 as the regular monthly price. Lifetime and business plans are also sold.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-24",
+      "ownedBySite": false
+    },
+    {
       "slug": "glintmake-image-to-stl",
       "name": "Glintmake Image to STL Converter",
       "url": "https://glintmake.com/image-to-stl/?utm_source=skipthecad&utm_medium=directory&utm_campaign=backlinks",
@@ -6447,6 +6473,159 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-11-16",
+      "ownedBySite": false
+    },
+    {
+      "slug": "hotend-gridfinity-from-photo",
+      "name": "hotend Gridfinity from a Photo",
+      "url": "https://hotend.es/en/tools/gridfinity-from-photo/",
+      "page": "https://skipthecad.com/generators/hotend-gridfinity-from-photo/",
+      "category": "storage",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up. The site earns from affiliate links on its printer pages.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-23",
+      "ownedBySite": false
+    },
+    {
+      "slug": "hotend-image-to-stl",
+      "name": "hotend Image to STL",
+      "url": "https://hotend.es/en/tools/image-to-stl/",
+      "page": "https://skipthecad.com/generators/hotend-image-to-stl/",
+      "category": "image-relief",
+      "secondaryCategories": [
+        "cookie-cutters",
+        "keychains"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up. The site earns from affiliate links on its printer pages.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF",
+        "OBJ",
+        "PLY"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-23",
+      "ownedBySite": false
+    },
+    {
+      "slug": "hotend-lithophane-generator",
+      "name": "hotend Lithophane Generator",
+      "url": "https://hotend.es/en/tools/lithophane/",
+      "page": "https://skipthecad.com/generators/hotend-lithophane-generator/",
+      "category": "lithophanes",
+      "secondaryCategories": [
+        "vases-lamps",
+        "gifts"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up. The site earns from affiliate links on its printer pages.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF",
+        "OBJ",
+        "PLY"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-23",
+      "ownedBySite": false
+    },
+    {
+      "slug": "hotend-stained-glass-generator",
+      "name": "hotend Stained Glass Generator",
+      "url": "https://hotend.es/en/tools/stained-glass/",
+      "page": "https://skipthecad.com/generators/hotend-stained-glass-generator/",
+      "category": "customizers",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up. The site earns from affiliate links on its printer pages.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-23",
+      "ownedBySite": false
+    },
+    {
+      "slug": "hotend-text-qr-generator",
+      "name": "hotend 3D Text & QR",
+      "url": "https://hotend.es/en/tools/text-to-stl/",
+      "page": "https://skipthecad.com/generators/hotend-text-qr-generator/",
+      "category": "signs-text",
+      "secondaryCategories": [
+        "keychains",
+        "codes"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up. The site earns from affiliate links on its printer pages.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF",
+        "OBJ",
+        "PLY"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-23",
+      "ownedBySite": false
+    },
+    {
+      "slug": "hotend-voronoi-generator",
+      "name": "hotend Voronoi Generator",
+      "url": "https://hotend.es/en/tools/voronoi/",
+      "page": "https://skipthecad.com/generators/hotend-voronoi-generator/",
+      "category": "customizers",
+      "secondaryCategories": [
+        "vases-lamps"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up. The site earns from affiliate links on its printer pages.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF",
+        "OBJ",
+        "PLY"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-23",
       "ownedBySite": false
     },
     {
@@ -11605,6 +11784,27 @@
       "ownedBySite": false
     },
     {
+      "slug": "nail-once-picture-frame-spacers",
+      "name": "Nail Once Picture Frame Spacers",
+      "url": "https://nailonce.pages.dev/picture-frame-spacer/",
+      "page": "https://skipthecad.com/generators/nail-once-picture-frame-spacers/",
+      "category": "mechanical",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "The spacers are free, no sign-up. The separate Wall Pack, with all nail positions and hanging strips, is $7.99 once.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-23",
+      "ownedBySite": false
+    },
+    {
       "slug": "name-keychain-generator-no-ams",
       "name": "Name Keychain Generator [NO AMS]",
       "url": "https://makerworld.com/en/models/2115391-name-keychain-generator-no-ams",
@@ -13564,6 +13764,29 @@
       "accountRequired": true,
       "openSource": true,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "photostockbooth-lithophane-studio",
+      "name": "Lithophane-Studio (Photostockbooth)",
+      "url": "https://forum.photostockbooth.com/werkzeuge/lithophane-studio/",
+      "page": "https://skipthecad.com/generators/photostockbooth-lithophane-studio/",
+      "category": "lithophanes",
+      "secondaryCategories": [
+        "vases-lamps"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-24",
       "ownedBySite": false
     },
     {
@@ -18293,6 +18516,28 @@
       "ownedBySite": false
     },
     {
+      "slug": "tumbletrail-studio",
+      "name": "Tumbletrail Studio",
+      "url": "https://darkn-tumbletrail.darken3.chatgpt.site/",
+      "page": "https://skipthecad.com/generators/tumbletrail-studio/",
+      "category": "puzzles-games",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-24",
+      "ownedBySite": false
+    },
+    {
       "slug": "turbo-whistle-siren",
       "name": "Turbo Whistle Siren",
       "url": "https://makerworld.com/en/models/549187-turbo-whistle-siren",
@@ -19230,6 +19475,27 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-10-08",
+      "ownedBySite": false
+    },
+    {
+      "slug": "voxel3d-text-to-stl",
+      "name": "Voxel3D Text to STL",
+      "url": "https://voxel3d.app/text-stl",
+      "page": "https://skipthecad.com/generators/voxel3d-text-to-stl/",
+      "category": "signs-text",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "The text tool is free, no sign-up or credits. The AI image-to-3D generator on the same site uses paid credits.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-24",
       "ownedBySite": false
     },
     {
