@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-12-24",
-  "count": 848,
+  "dateModified": "2026-12-25",
+  "count": 855,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -941,6 +941,28 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-10-19",
+      "ownedBySite": false
+    },
+    {
+      "slug": "ai3dmesh-png-to-3mf",
+      "name": "AI3DMesh PNG to 3MF",
+      "url": "https://ai3dmesh.com/png-to-3mf",
+      "page": "https://skipthecad.com/generators/ai3dmesh-png-to-3mf/",
+      "category": "image-relief",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "Free preview and 2 starter credits after signing in; each export costs 1 credit. 40 credits cost $15 once, or $12 a month for 40 a month.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "3MF",
+        "STL"
+      ],
+      "multicolor": true,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-25",
       "ownedBySite": false
     },
     {
@@ -2348,6 +2370,29 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "cloudcreek-ai-3d-studio",
+      "name": "CloudCreek AI 3D Studio",
+      "url": "https://cloudcreekai.com/",
+      "page": "https://skipthecad.com/generators/cloudcreek-ai-3d-studio/",
+      "category": "vases-lamps",
+      "secondaryCategories": [
+        "image-relief"
+      ],
+      "pricing": "freemium",
+      "priceNote": "The editor, photo reliefs and STL downloads are free without an account. AI designs use credits: $3.99 for 10 or $9.99 for 40, paid once.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-25",
       "ownedBySite": false
     },
     {
@@ -10424,6 +10469,28 @@
       "ownedBySite": false
     },
     {
+      "slug": "meshforge3d-keychain-maker",
+      "name": "MeshForge3D Keychain Maker",
+      "url": "https://meshforge.foxaeon.com/convert/stl-to-keychain-3mf",
+      "page": "https://skipthecad.com/generators/meshforge3d-keychain-maker/",
+      "category": "keychains",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "STL export up to 100,000 triangles is free, no sign-up. Color 3MF and larger models need Maker Pro, $15 a month.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-25",
+      "ownedBySite": false
+    },
+    {
       "slug": "meshpic",
       "name": "MeshPic",
       "url": "https://meshpic.com/",
@@ -11710,6 +11777,27 @@
       "ownedBySite": false
     },
     {
+      "slug": "mx-tag-lab",
+      "name": "MX Tag Lab",
+      "url": "https://mx-tag-lab.glisteningseal512.chatgpt.site/",
+      "page": "https://skipthecad.com/generators/mx-tag-lab/",
+      "category": "keychains",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "The STL is free, no sign-up. Printed tags cost $12 each, with pickup in Petaluma, California.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-25",
+      "ownedBySite": false
+    },
+    {
       "slug": "mylasertools-3d-dual-view-text",
       "name": "MyLaserTools 3D Dual-View Text Generator",
       "url": "https://www.mylasertools.com/3d-dual-view-text",
@@ -11781,6 +11869,27 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-10-15",
+      "ownedBySite": false
+    },
+    {
+      "slug": "nail-once-photo-lithophane",
+      "name": "Nail Once Photo Lithophane",
+      "url": "https://nailonce.pages.dev/photo-lithophane/",
+      "page": "https://skipthecad.com/generators/nail-once-photo-lithophane/",
+      "category": "lithophanes",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "Free: the test piece from your own photo and the train set, no account. The full three-panel set of your own photo needs the Wall Pack, $7.99 once for unlimited photos.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-24",
       "ownedBySite": false
     },
     {
@@ -15819,6 +15928,31 @@
       "ownedBySite": false
     },
     {
+      "slug": "shapeslot",
+      "name": "ShapeSlot",
+      "url": "https://shapeslot.com/",
+      "page": "https://skipthecad.com/generators/shapeslot/",
+      "category": "storage",
+      "secondaryCategories": [
+        "boxes"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Free without an account: all four designers, STL and 3MF, up to 3 tools in a tray. Pro is $8 a month and Pro Seller $15 a month, less if you pay by the year.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF",
+        "STEP"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-25",
+      "ownedBySite": false
+    },
+    {
       "slug": "shapiful",
       "name": "Shapiful",
       "url": "https://www.shapiful.com/3d-model/en/",
@@ -16162,6 +16296,32 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "snap2stl",
+      "name": "Snap2STL",
+      "url": "https://snap2stl.com/",
+      "page": "https://skipthecad.com/generators/snap2stl/",
+      "category": "image-relief",
+      "secondaryCategories": [
+        "lithophanes",
+        "keychains",
+        "cookie-cutters"
+      ],
+      "pricing": "free",
+      "priceNote": "The image converters are free and unlimited, no sign-up. Paid AI packs for 3D figurines are announced from $6.99, with a waitlist on 24 Dec 2026.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-25",
       "ownedBySite": false
     },
     {
