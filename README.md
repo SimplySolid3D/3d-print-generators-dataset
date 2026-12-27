@@ -1,26 +1,26 @@
 # No-CAD 3D print generators: open dataset
 
-860 tools that turn a form, a photo or a line of text into a printable 3D file (STL, 3MF and more)
+869 tools that turn a form, a photo or a line of text into a printable 3D file (STL, 3MF and more)
 without CAD skills: lithophanes, Gridfinity bins, signs, keychains, terrain maps, AI text-to-3D and more.
 Every tool is listed and checked by hand on **[SkipTheCAD](https://skipthecad.com/)**, the directory of
 3D print generators. This repository mirrors that list as open data and is updated every day.
 
 - **JSON:** [`data/generators.json`](data/generators.json) (same file as https://skipthecad.com/generators.json)
 - **CSV:** [`data/generators.csv`](data/generators.csv) (one row per tool, lists joined with `;`)
-- **Last check of any listing:** 2026-12-25
+- **Last check of any listing:** 2026-12-27
 
 ## At a glance
 
 | | Tools | Share |
 | --- | ---: | ---: |
-| Free | 622 | 72% |
-| Freemium | 179 | 21% |
-| Paid | 59 | 7% |
-| Runs in a browser | 641 | 75% |
-| Exports STL | 770 | 90% |
-| Exports 3MF | 515 | 60% |
-| Multicolor | 284 | 33% |
-| No account needed | 477 | 55% |
+| Free | 627 | 72% |
+| Freemium | 182 | 21% |
+| Paid | 60 | 7% |
+| Runs in a browser | 648 | 75% |
+| Exports STL | 779 | 90% |
+| Exports 3MF | 520 | 60% |
+| Multicolor | 286 | 33% |
+| No account needed | 484 | 56% |
 | Open source | 137 | 16% |
 
 More numbers per category: [skipthecad.com/stats](https://skipthecad.com/stats/).
@@ -35,14 +35,14 @@ More numbers per category: [skipthecad.com/stats](https://skipthecad.com/stats/)
 | [Signs & Text](https://skipthecad.com/category/signs-text/) | 77 |
 | [Keychains](https://skipthecad.com/category/keychains/) | 36 |
 | [QR & NFC Codes](https://skipthecad.com/category/codes/) | 25 |
-| [Maps & Terrain](https://skipthecad.com/category/maps-terrain/) | 47 |
-| [AI to 3D](https://skipthecad.com/category/ai-3d/) | 71 |
-| [Image to Relief](https://skipthecad.com/category/image-relief/) | 57 |
+| [Maps & Terrain](https://skipthecad.com/category/maps-terrain/) | 48 |
+| [AI to 3D](https://skipthecad.com/category/ai-3d/) | 73 |
+| [Image to Relief](https://skipthecad.com/category/image-relief/) | 58 |
 | [Cookie Cutters](https://skipthecad.com/category/cookie-cutters/) | 25 |
 | [Vases & Lamps](https://skipthecad.com/category/vases-lamps/) | 45 |
-| [Mechanical Parts](https://skipthecad.com/category/mechanical/) | 124 |
+| [Mechanical Parts](https://skipthecad.com/category/mechanical/) | 126 |
 | [Puzzles & Games](https://skipthecad.com/category/puzzles-games/) | 64 |
-| [Customizers](https://skipthecad.com/category/customizers/) | 48 |
+| [Customizers](https://skipthecad.com/category/customizers/) | 51 |
 | [Gifts](https://skipthecad.com/category/gifts/) | 59 |
 
 Counted by primary category; tools can also appear in up to three other categories (`secondaryCategories`).

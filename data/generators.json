@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-12-25",
-  "count": 860,
+  "dateModified": "2026-12-27",
+  "count": 869,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -437,6 +437,29 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-10-25",
+      "ownedBySite": false
+    },
+    {
+      "slug": "3dcalcs-image-to-stl",
+      "name": "3DCalcs Image to STL Converter",
+      "url": "https://3dcalcs.com/en/tools/image-to-stl-converter/",
+      "page": "https://skipthecad.com/generators/3dcalcs-image-to-stl/",
+      "category": "image-relief",
+      "secondaryCategories": [
+        "lithophanes"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-27",
       "ownedBySite": false
     },
     {
@@ -2889,6 +2912,30 @@
       "ownedBySite": false
     },
     {
+      "slug": "coverforge",
+      "name": "CoverForge",
+      "url": "https://coverforge.ooctopusstore.com/",
+      "page": "https://skipthecad.com/generators/coverforge/",
+      "category": "customizers",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "free",
+      "priceNote": "Free during the public beta, no sign-up.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "3MF",
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-27",
+      "ownedBySite": false
+    },
+    {
       "slug": "creality-cloud-lithophane-maker",
       "name": "Creality Cloud Lithophane Maker",
       "url": "https://www.crealitycloud.com/lithophane",
@@ -3285,6 +3332,30 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-12-15",
+      "ownedBySite": false
+    },
+    {
+      "slug": "custom-war-minis",
+      "name": "Custom War Minis",
+      "url": "https://customwarminis.com/",
+      "page": "https://skipthecad.com/generators/custom-war-minis/",
+      "category": "ai-3d",
+      "secondaryCategories": [
+        "puzzles-games"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Three free credits, one per model. Then $7.99 for 5 credits or $19.99 for 15, or a plan from $12.99 a month (US App Store prices).",
+      "platform": [
+        "ios"
+      ],
+      "outputs": [
+        "STL",
+        "GLB"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-27",
       "ownedBySite": false
     },
     {
@@ -3749,6 +3820,30 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-09-25",
+      "ownedBySite": false
+    },
+    {
+      "slug": "cut-and-fit",
+      "name": "Cut and fit",
+      "url": "https://pistacho369.itch.io/cut-and-fit",
+      "page": "https://skipthecad.com/generators/cut-and-fit/",
+      "category": "customizers",
+      "secondaryCategories": [
+        "mechanical"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Single is free, for one model at a time. Batch costs $19 once, for up to 20 models and 3MF plates.",
+      "platform": [
+        "windows"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-27",
       "ownedBySite": false
     },
     {
@@ -9074,7 +9169,7 @@
       "multicolor": false,
       "accountRequired": false,
       "openSource": false,
-      "verifiedOn": "2026-12-11",
+      "verifiedOn": "2026-12-27",
       "ownedBySite": false
     },
     {
@@ -11383,6 +11478,30 @@
       "ownedBySite": false
     },
     {
+      "slug": "modelador3d-ruler-generator",
+      "name": "Modelador 3D Ruler Generator",
+      "url": "https://modelador3d.com.br/personalizador/reguas",
+      "page": "https://skipthecad.com/generators/modelador3d-ruler-generator/",
+      "category": "mechanical",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "free",
+      "priceNote": "Free download after registration. For commercial use of printed pieces, check the applicable terms with Modelador 3D.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "3MF",
+        "STL"
+      ],
+      "multicolor": true,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-27",
+      "ownedBySite": false
+    },
+    {
       "slug": "modelador3d-snapframe",
       "name": "Modelador 3D SnapFrame Picture Frame Generator",
       "url": "https://modelador3d.com.br/personalizador/moldura-quadro",
@@ -12338,6 +12457,27 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "nyzora-topographic-map-generator",
+      "name": "Nyzora 3D Topographic Map Generator",
+      "url": "https://nyzora.fr/en/tools/3d-topographic-map-generator",
+      "page": "https://skipthecad.com/generators/nyzora-topographic-map-generator/",
+      "category": "maps-terrain",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "The standard STL is free up to 180 mm, no account. The finer HD version, up to 300 mm, costs 30 credits and needs an account.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-27",
       "ownedBySite": false
     },
     {
@@ -14118,6 +14258,29 @@
       "ownedBySite": false
     },
     {
+      "slug": "picture-to-3d",
+      "name": "Picture to 3D",
+      "url": "https://pictureto3d.net/",
+      "page": "https://skipthecad.com/generators/picture-to-3d/",
+      "category": "ai-3d",
+      "secondaryCategories": [],
+      "pricing": "paid",
+      "priceNote": "One credit per model: $9.90 for 10, $19.90 for 22 or $29.90 for 35, plus sales tax where it applies. No subscription. The file converters are free.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF",
+        "GLB"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-27",
+      "ownedBySite": false
+    },
+    {
       "slug": "piled-3d-cad-multi-tool",
       "name": "PILED 3D CAD Multi Tool",
       "url": "https://store.steampowered.com/app/3565810/PILED_3D_CAD_MULTI_TOOL/",
@@ -15611,12 +15774,13 @@
         "web"
       ],
       "outputs": [
-        "STL"
+        "STL",
+        "3MF"
       ],
-      "multicolor": false,
+      "multicolor": true,
       "accountRequired": false,
       "openSource": false,
-      "verifiedOn": "2026-12-14",
+      "verifiedOn": "2026-12-27",
       "ownedBySite": false
     },
     {
@@ -15928,6 +16092,27 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-12-17",
+      "ownedBySite": false
+    },
+    {
+      "slug": "seven-slots",
+      "name": "Seven Slots",
+      "url": "https://eva-slot-fit.beacon.host/",
+      "page": "https://skipthecad.com/generators/seven-slots/",
+      "category": "mechanical",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up. Custom parts are paid.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-27",
       "ownedBySite": false
     },
     {
@@ -19773,6 +19958,29 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-12-24",
+      "ownedBySite": false
+    },
+    {
+      "slug": "watch-design-lab",
+      "name": "Watch Design Lab",
+      "url": "https://watchdesignlab.com/",
+      "page": "https://skipthecad.com/generators/watch-design-lab/",
+      "category": "customizers",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up needed to design and export.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "STEP",
+        "GLB"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-27",
       "ownedBySite": false
     },
     {
