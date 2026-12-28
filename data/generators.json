@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-12-27",
-  "count": 869,
+  "dateModified": "2026-12-28",
+  "count": 878,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -1281,7 +1281,7 @@
       "multicolor": false,
       "accountRequired": true,
       "openSource": false,
-      "verifiedOn": "2026-12-25",
+      "verifiedOn": "2026-12-27",
       "ownedBySite": false
     },
     {
@@ -2987,6 +2987,32 @@
       "ownedBySite": false
     },
     {
+      "slug": "creatide-image-to-3d",
+      "name": "Creatide AI Image to 3D",
+      "url": "https://creatide.ai/image-to-3d",
+      "page": "https://skipthecad.com/generators/creatide-image-to-3d/",
+      "category": "ai-3d",
+      "secondaryCategories": [],
+      "pricing": "paid",
+      "priceNote": "Starter costs $19.90 a month, or $14.99 a month billed yearly, for 1,000 credits. That is about 24 models at the default 41 credits.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF",
+        "OBJ",
+        "GLB",
+        "FBX",
+        "USDZ"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-28",
+      "ownedBySite": false
+    },
+    {
       "slug": "cross-stitch-grid-parametric",
       "name": "Cross Stitch Grid - Parametric",
       "url": "https://makerworld.com/en/models/2818971-cross-stitch-grid-parametric",
@@ -4078,6 +4104,32 @@
       "openSource": false,
       "verifiedOn": "2026-12-15",
       "ownedBySite": true
+    },
+    {
+      "slug": "depthcraft",
+      "name": "DepthCraft",
+      "url": "https://depthcraft3d.com/",
+      "page": "https://skipthecad.com/generators/depthcraft/",
+      "category": "image-relief",
+      "secondaryCategories": [
+        "lithophanes",
+        "keychains"
+      ],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up and no credits.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "SVG",
+        "PNG"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-28",
+      "ownedBySite": false
     },
     {
       "slug": "depthmaphub-image-to-stl-relief",
@@ -5357,6 +5409,27 @@
       "ownedBySite": false
     },
     {
+      "slug": "formlatch-rod-fit-test",
+      "name": "Formlatch Rod Fit Test",
+      "url": "https://formlatch.cc/rod-fit",
+      "page": "https://skipthecad.com/generators/formlatch-rod-fit-test/",
+      "category": "mechanical",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up. A cross clip in custom sizes is listed at $9, but its checkout was closed when we looked.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-28",
+      "ownedBySite": false
+    },
+    {
       "slug": "fractions-made-fun-customizable",
       "name": "Fractions Made Fun (Customizable)",
       "url": "https://makerworld.com/en/models/2550318-fractions-made-fun-customizable",
@@ -6363,6 +6436,27 @@
       "accountRequired": false,
       "openSource": true,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "gridkerf-spare-part-maker",
+      "name": "GridKerf Spare Part Maker",
+      "url": "https://gridkerf.com/custom/parts/",
+      "page": "https://skipthecad.com/generators/gridkerf-spare-part-maker/",
+      "category": "mechanical",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "Spacers and the fit tests are free. Other parts cost €4.99 per order, with up to four designs in one order.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-28",
       "ownedBySite": false
     },
     {
@@ -8441,6 +8535,27 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-10-25",
+      "ownedBySite": false
+    },
+    {
+      "slug": "layerlab-pegboard-generator",
+      "name": "LayerLab Pegboard Generator",
+      "url": "https://layerlab.ki-ki.app/en/edit/",
+      "page": "https://skipthecad.com/generators/layerlab-pegboard-generator/",
+      "category": "storage",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-28",
       "ownedBySite": false
     },
     {
@@ -11786,6 +11901,31 @@
       "openSource": false,
       "verifiedOn": "2026-12-15",
       "ownedBySite": true
+    },
+    {
+      "slug": "mono-photo-keychain",
+      "name": "mono.",
+      "url": "https://monostl.github.io/",
+      "page": "https://skipthecad.com/generators/mono-photo-keychain/",
+      "category": "keychains",
+      "secondaryCategories": [
+        "image-relief",
+        "gifts"
+      ],
+      "pricing": "free",
+      "priceNote": "Free without an account. The page announces a subscription as coming soon.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-28",
+      "ownedBySite": false
     },
     {
       "slug": "moon2stl",
@@ -15780,7 +15920,7 @@
       "multicolor": true,
       "accountRequired": false,
       "openSource": false,
-      "verifiedOn": "2026-12-27",
+      "verifiedOn": "2026-12-28",
       "ownedBySite": false
     },
     {
@@ -16010,6 +16150,31 @@
       "accountRequired": false,
       "openSource": true,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "roster-tags",
+      "name": "Roster Tags",
+      "url": "https://brianandtegan.com/shop/roster-tags/",
+      "page": "https://skipthecad.com/generators/roster-tags/",
+      "category": "keychains",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "$12 once for the desktop download with full names and team lists. A single tag with initials is free in the browser, for personal use.",
+      "platform": [
+        "web",
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-28",
       "ownedBySite": false
     },
     {
@@ -16783,6 +16948,27 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-10-10",
+      "ownedBySite": false
+    },
+    {
+      "slug": "spoolcrib-spool-width-gauge",
+      "name": "SpoolCrib Spool Width Gauge",
+      "url": "https://spoolcrib.pages.dev/gauge/",
+      "page": "https://skipthecad.com/generators/spoolcrib-spool-width-gauge/",
+      "category": "storage",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up. The box planner on the same site has Amazon affiliate links.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-28",
       "ownedBySite": false
     },
     {
@@ -18501,6 +18687,30 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "to3dmodel",
+      "name": "To3DModel",
+      "url": "https://to3dmodel.com/",
+      "page": "https://skipthecad.com/generators/to3dmodel/",
+      "category": "ai-3d",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "One free draft a day as a guest and three more after sign-up. Credit packs start at $9 for 15 credits and do not expire.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "GLB",
+        "OBJ",
+        "USDZ"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-28",
       "ownedBySite": false
     },
     {
