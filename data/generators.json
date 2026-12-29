@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-12-28",
-  "count": 878,
+  "dateModified": "2026-12-29",
+  "count": 883,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -986,6 +986,27 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-12-25",
+      "ownedBySite": false
+    },
+    {
+      "slug": "aiprintgen-image-to-stl",
+      "name": "AIprintgen Image to STL",
+      "url": "https://aiprintgen.com/image-to-stl",
+      "page": "https://skipthecad.com/generators/aiprintgen-image-to-stl/",
+      "category": "image-relief",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "This converter is free without an account. Other AIprintgen tools, such as the 3D and bas-relief generators, use paid credits.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-29",
       "ownedBySite": false
     },
     {
@@ -4058,6 +4079,30 @@
       "ownedBySite": false
     },
     {
+      "slug": "datum",
+      "name": "Datum",
+      "url": "https://datum-cad.com/make/step-file-from-text",
+      "page": "https://skipthecad.com/generators/datum/",
+      "category": "mechanical",
+      "secondaryCategories": [
+        "ai-3d"
+      ],
+      "pricing": "free",
+      "priceNote": "Free without an account.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "STEP"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-28",
+      "ownedBySite": false
+    },
+    {
       "slug": "deck-in-a-box",
       "name": "Deck in a Box",
       "url": "https://deckinabox.sgenoud.com/",
@@ -4675,6 +4720,74 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "easy3mf-custom-name-keychain",
+      "name": "Easy3MF Custom Name Keychain",
+      "url": "https://easy3mf.com/custom-name-keychain-12iuf",
+      "page": "https://skipthecad.com/generators/easy3mf-custom-name-keychain/",
+      "category": "keychains",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "This tool is free, with no export limit shown. Paid plans for the rest of Easy3MF are $5 a month (Standard) and $10 a month (Pro). Selling prints needs Pro.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-28",
+      "ownedBySite": false
+    },
+    {
+      "slug": "easy3mf-dog-collar-name-tag",
+      "name": "Easy3MF Dog Collar Name Tag",
+      "url": "https://easy3mf.com/dog-collar-name-tag-8t5qb",
+      "page": "https://skipthecad.com/generators/easy3mf-dog-collar-name-tag/",
+      "category": "keychains",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "This tool is free, with no export limit shown. Paid plans for the rest of Easy3MF are $5 a month (Standard) and $10 a month (Pro). Selling prints needs Pro.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-28",
+      "ownedBySite": false
+    },
+    {
+      "slug": "easy3mf-qr-code-keychain",
+      "name": "Easy3MF QR Code Keychain",
+      "url": "https://easy3mf.com/qr-code-keychain-2m4kc",
+      "page": "https://skipthecad.com/generators/easy3mf-qr-code-keychain/",
+      "category": "codes",
+      "secondaryCategories": [
+        "keychains"
+      ],
+      "pricing": "freemium",
+      "priceNote": "This tool is free, with no export limit shown. Paid plans for the rest of Easy3MF are $5 a month (Standard) and $10 a month (Pro). Selling prints needs Pro.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": true,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-28",
       "ownedBySite": false
     },
     {
@@ -5416,7 +5529,7 @@
       "category": "mechanical",
       "secondaryCategories": [],
       "pricing": "free",
-      "priceNote": "Free, no sign-up. A cross clip in custom sizes is listed at $9, but its checkout was closed when we looked.",
+      "priceNote": "The fit test is free, no sign-up. A custom cross clip STL pack for your two rod sizes costs $9.",
       "platform": [
         "web"
       ],
