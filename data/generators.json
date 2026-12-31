@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-12-29",
-  "count": 890,
+  "dateModified": "2026-12-31",
+  "count": 904,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -846,6 +846,27 @@
       "ownedBySite": false
     },
     {
+      "slug": "3dtoolbench-lithophane-maker",
+      "name": "3DToolbench Lithophane Maker",
+      "url": "https://3dtoolbench.com/lithophane-maker",
+      "page": "https://skipthecad.com/generators/3dtoolbench-lithophane-maker/",
+      "category": "lithophanes",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up. The optional Maker plan ($9.99 a month) adds batch conversion and quotes for print shops.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-30",
+      "ownedBySite": false
+    },
+    {
       "slug": "a-maze-ring",
       "name": "A-Maze-Ring",
       "url": "https://karpatic.github.io/amazering/",
@@ -1006,7 +1027,7 @@
       "multicolor": false,
       "accountRequired": false,
       "openSource": false,
-      "verifiedOn": "2026-12-29",
+      "verifiedOn": "2026-12-31",
       "ownedBySite": false
     },
     {
@@ -4279,7 +4300,7 @@
         "ai-3d"
       ],
       "pricing": "free",
-      "priceNote": "Free, no account, no daily limit. DepthGen Pro desktop app $49.99 once (optional).",
+      "priceNote": "Free, no account, no daily limit. Optional: DepthGen Pro desktop app $49.99 once; full files from the Sculpt button need Depthue Studio, from $9 a month.",
       "platform": [
         "web"
       ],
@@ -4290,7 +4311,7 @@
       "multicolor": false,
       "accountRequired": false,
       "openSource": false,
-      "verifiedOn": "2026-12-03",
+      "verifiedOn": "2026-12-30",
       "ownedBySite": false
     },
     {
@@ -6554,6 +6575,28 @@
       "ownedBySite": false
     },
     {
+      "slug": "gridfinitygenerator-net",
+      "name": "GridfinityGenerator.net",
+      "url": "https://gridfinitygenerator.net/",
+      "page": "https://skipthecad.com/generators/gridfinitygenerator-net/",
+      "category": "storage",
+      "secondaryCategories": [],
+      "pricing": "freemium",
+      "priceNote": "Bins, baseplates, the drawer planner and standard holders are free without an account. Pro designs: Maker Pack $4.99 for 12 credits, or Lifetime Pro $12.99 once (launch price, regular $19.99). No subscription.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-31",
+      "ownedBySite": false
+    },
+    {
       "slug": "gridfinityplanner",
       "name": "GridfinityPlanner",
       "url": "https://gridfinityplanner.com/",
@@ -7522,8 +7565,8 @@
     },
     {
       "slug": "imageto3dgen-lithophane-maker",
-      "name": "ImageTo3DGen Lithophane Maker",
-      "url": "https://imageto3dgen.com/lithophane-maker",
+      "name": "ImageClay Lithophane Maker",
+      "url": "https://imageclay.com/lithophane-maker",
       "page": "https://skipthecad.com/generators/imageto3dgen-lithophane-maker/",
       "category": "lithophanes",
       "secondaryCategories": [],
@@ -7538,7 +7581,7 @@
       "multicolor": false,
       "accountRequired": false,
       "openSource": false,
-      "verifiedOn": "2026-12-25",
+      "verifiedOn": "2026-12-31",
       "ownedBySite": false
     },
     {
@@ -8552,6 +8595,32 @@
       "accountRequired": false,
       "openSource": true,
       "verifiedOn": "2026-09-25",
+      "ownedBySite": false
+    },
+    {
+      "slug": "kuvon3d",
+      "name": "Kuvon3D",
+      "url": "https://kuvon3d.com/",
+      "page": "https://skipthecad.com/generators/kuvon3d/",
+      "category": "ai-3d",
+      "secondaryCategories": [
+        "gifts"
+      ],
+      "pricing": "freemium",
+      "priceNote": "20 free credits on sign-up, no card. One-time packs that never expire: 100 credits $9.90, 300 for $24.90, 1,000 for $69. Plans: Starter $12 (150 credits), Maker $29 (500), Pro $79 (1,500) a month, less when billed yearly. A model costs 10 credits on Tripo H3.1, 20 on Seed3D 3.0 and up to 60 on Hi3D 3.0.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF",
+        "OBJ",
+        "GLB"
+      ],
+      "multicolor": true,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-30",
       "ownedBySite": false
     },
     {
@@ -12058,6 +12127,98 @@
       "ownedBySite": false
     },
     {
+      "slug": "mold-maker-tools-silicone-mold-box",
+      "name": "Mold Maker Tools Silicone Mold Box Generator",
+      "url": "https://moldmakertools.com/silicone-mold-box/",
+      "page": "https://skipthecad.com/generators/mold-maker-tools-silicone-mold-box/",
+      "category": "mechanical",
+      "secondaryCategories": [
+        "customizers"
+      ],
+      "pricing": "freemium",
+      "priceNote": "1 free download without an account, shared by all tools on the site, and 3 more for eligible new accounts. After that $6 for 10 downloads or $12 a month without a limit.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-31",
+      "ownedBySite": false
+    },
+    {
+      "slug": "mold-maker-tools-stamp-maker",
+      "name": "Mold Maker Tools Stamp Maker",
+      "url": "https://moldmakertools.com/stamp-maker/",
+      "page": "https://skipthecad.com/generators/mold-maker-tools-stamp-maker/",
+      "category": "cookie-cutters",
+      "secondaryCategories": [
+        "signs-text"
+      ],
+      "pricing": "freemium",
+      "priceNote": "1 free download without an account, shared by all tools on the site, and 3 more for eligible new accounts. After that $6 for 10 downloads or $12 a month without a limit.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-31",
+      "ownedBySite": false
+    },
+    {
+      "slug": "mold-maker-tools-texture-roller",
+      "name": "Mold Maker Tools Texture Roller Generator",
+      "url": "https://moldmakertools.com/texture-roller-generator/",
+      "page": "https://skipthecad.com/generators/mold-maker-tools-texture-roller/",
+      "category": "cookie-cutters",
+      "secondaryCategories": [
+        "mechanical"
+      ],
+      "pricing": "freemium",
+      "priceNote": "1 free download without an account, shared by all tools on the site, and 3 more for eligible new accounts. After that $6 for 10 downloads or $12 a month without a limit.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-31",
+      "ownedBySite": false
+    },
+    {
+      "slug": "mold-maker-tools-two-part-mold",
+      "name": "Mold Maker Tools Two-Part Mold Generator",
+      "url": "https://moldmakertools.com/3d-printed-mold-generator/",
+      "page": "https://skipthecad.com/generators/mold-maker-tools-two-part-mold/",
+      "category": "mechanical",
+      "secondaryCategories": [
+        "customizers"
+      ],
+      "pricing": "freemium",
+      "priceNote": "1 free download without an account, shared by all tools on the site, and 3 more for eligible new accounts. After that $6 for 10 downloads or $12 a month without a limit.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-31",
+      "ownedBySite": false
+    },
+    {
       "slug": "mold-studio",
       "name": "Mold Studio",
       "url": "https://moldstudio.app/",
@@ -14939,6 +15100,32 @@
       "ownedBySite": false
     },
     {
+      "slug": "pngtostl-net",
+      "name": "PNGtoSTL.net",
+      "url": "https://pngtostl.net/",
+      "page": "https://skipthecad.com/generators/pngtostl-net/",
+      "category": "image-relief",
+      "secondaryCategories": [
+        "ai-3d",
+        "keychains"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Image to STL and the print tools are free without an account. AI credits: Starter $3.99 once for 8, Credit Pack $6.99 for 15, Pro $12.99 a month for 40. An AI model costs 2 to 4 credits.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF",
+        "GLB"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-31",
+      "ownedBySite": false
+    },
+    {
       "slug": "pocketry",
       "name": "Pocketry",
       "url": "https://pocketry.xyz/",
@@ -15983,6 +16170,55 @@
       "ownedBySite": false
     },
     {
+      "slug": "prompttocad",
+      "name": "PromptToCAD",
+      "url": "https://prompttocad.com/",
+      "page": "https://skipthecad.com/generators/prompttocad/",
+      "category": "ai-3d",
+      "secondaryCategories": [
+        "mechanical",
+        "boxes"
+      ],
+      "pricing": "freemium",
+      "priceNote": "One free Standard AI run a day without an account, plus 5 credits on sign-up (valid 30 days). One-time packs that never expire: 80 credits $9.90 or 240 for $24.90. Plans: Maker $15.90 (180 credits) or Studio $29.90 (380) a month, half that per month when billed yearly. Standard costs 1 credit, Pro 2. Presets, sliders and downloads are free.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF",
+        "STEP"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-30",
+      "ownedBySite": false
+    },
+    {
+      "slug": "prompttocad-gridfinity-generator",
+      "name": "PromptToCAD Gridfinity Generator",
+      "url": "https://prompttocad.com/gridfinity-generator",
+      "page": "https://skipthecad.com/generators/prompttocad-gridfinity-generator/",
+      "category": "storage",
+      "secondaryCategories": [],
+      "pricing": "free",
+      "priceNote": "Free, no sign-up.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL",
+        "3MF",
+        "STEP"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-30",
+      "ownedBySite": false
+    },
+    {
       "slug": "ptp-create-color-lithophane",
       "name": "PTP Create Color Lithophane Creator",
       "url": "https://www.ptpcreate.com/colorlithophane",
@@ -16450,6 +16686,29 @@
       "ownedBySite": false
     },
     {
+      "slug": "ruinyard",
+      "name": "Ruinyard",
+      "url": "https://weirdcanadian.gumroad.com/l/ruinyard",
+      "page": "https://skipthecad.com/generators/ruinyard/",
+      "category": "customizers",
+      "secondaryCategories": [],
+      "pricing": "paid",
+      "priceNote": "$29 once on Gumroad. The free demo does not save files.",
+      "platform": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-31",
+      "ownedBySite": false
+    },
+    {
       "slug": "s0lve-qr-code-3d-print-studio",
       "name": "s0lve.it QR Code & 3D Print Studio",
       "url": "https://www.s0lve.it/tools/qrcode.html",
@@ -16475,6 +16734,54 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-10-06",
+      "ownedBySite": false
+    },
+    {
+      "slug": "scaleprint-backscene-3d",
+      "name": "ScalePrint Backscene 3D",
+      "url": "https://slatefinch-studios.pages.dev/scaleprint-backscene-3d",
+      "page": "https://skipthecad.com/generators/scaleprint-backscene-3d/",
+      "category": "customizers",
+      "secondaryCategories": [],
+      "pricing": "paid",
+      "priceNote": "£14.99 once on Gumroad, no subscription. The OO cottage sample kit is free.",
+      "platform": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-30",
+      "ownedBySite": false
+    },
+    {
+      "slug": "scaleprint-layoutfit-studio",
+      "name": "ScalePrint LayoutFit Studio",
+      "url": "https://slatefinch-studios.pages.dev/scaleprint-layoutfit",
+      "page": "https://skipthecad.com/generators/scaleprint-layoutfit-studio/",
+      "category": "customizers",
+      "secondaryCategories": [],
+      "pricing": "paid",
+      "priceNote": "£14.99 once on Gumroad, no subscription. The fit-test STLs are free.",
+      "platform": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": false,
+      "openSource": false,
+      "verifiedOn": "2026-12-30",
       "ownedBySite": false
     },
     {
@@ -17197,6 +17504,32 @@
       "accountRequired": true,
       "openSource": false,
       "verifiedOn": "2026-09-25",
+      "ownedBySite": false
+    },
+    {
+      "slug": "speakcad",
+      "name": "SpeakCAD",
+      "url": "https://speakcad.com/",
+      "page": "https://skipthecad.com/generators/speakcad/",
+      "category": "ai-3d",
+      "secondaryCategories": [
+        "mechanical"
+      ],
+      "pricing": "freemium",
+      "priceNote": "Hand tools and their downloads are free with an account. AI plans: Maker €7.99 a month (60 credits), Pro €14.99 (120) or Unlimited €149.99; cheaper in the first year when paid yearly. A new AI part costs 3 to 8 credits. Without a plan, downloading an AI part costs 4 credits.",
+      "platform": [
+        "web",
+        "ios",
+        "android"
+      ],
+      "outputs": [
+        "STL",
+        "3MF"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2026-12-31",
       "ownedBySite": false
     },
     {
