@@ -6,8 +6,8 @@
   "attribution": "SkipTheCAD (https://skipthecad.com/)",
   "documentation": "https://skipthecad.com/stats/",
   "repository": "https://github.com/SimplySolid3D/3d-print-generators-dataset",
-  "dateModified": "2026-12-31",
-  "count": 904,
+  "dateModified": "2027-01-01",
+  "count": 905,
   "fields": {
     "slug": "Stable ID, also the last part of the page URL",
     "name": "Tool name",
@@ -16781,7 +16781,7 @@
       "multicolor": false,
       "accountRequired": false,
       "openSource": false,
-      "verifiedOn": "2026-12-30",
+      "verifiedOn": "2026-12-31",
       "ownedBySite": false
     },
     {
@@ -17529,7 +17529,7 @@
       "multicolor": false,
       "accountRequired": true,
       "openSource": false,
-      "verifiedOn": "2026-12-31",
+      "verifiedOn": "2027-01-01",
       "ownedBySite": false
     },
     {
@@ -20364,6 +20364,27 @@
       "accountRequired": false,
       "openSource": false,
       "verifiedOn": "2026-09-26",
+      "ownedBySite": false
+    },
+    {
+      "slug": "vibe-printing-studio",
+      "name": "Vibe Printing Studio",
+      "url": "https://vibeprinting.org/",
+      "page": "https://skipthecad.com/generators/vibe-printing-studio/",
+      "category": "ai-3d",
+      "secondaryCategories": [],
+      "pricing": "paid",
+      "priceNote": "No free generations. One-time packs: $5.99 for 40 credits, $12.99 for 90 or $26.99 for 200. A standard model or edit costs 20 credits, high detail 30. Credits never expire.",
+      "platform": [
+        "web"
+      ],
+      "outputs": [
+        "STL"
+      ],
+      "multicolor": false,
+      "accountRequired": true,
+      "openSource": false,
+      "verifiedOn": "2027-01-01",
       "ownedBySite": false
     },
     {
